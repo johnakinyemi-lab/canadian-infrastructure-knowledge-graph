@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-20",
+  "name": "Recreation Points (City of Waterloo)",
+  "custodian": "City of Waterloo",
+  "licence": "Waterloo Open Data User Licence",
+  "licence_source_url": "https://data.waterloo.ca/pages/open-data-licence",
+  "source_url": "https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/RecreationPoints/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 173,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 115026,
+  "sha256": "5ebfc6cd7ec59cd99ce42a18df1b90b5150733ebce8519d4cbdb444a9d1fb672",
+  "access_tier": "public",
+  "notes": "Publisher confirmed OpenData_Waterloo / City of Waterloo in hub item; licenceInfo empty per item, primary licence text captured from hub licence page item 8844e3b457d2436cb1029e7470b2be8c."
+}

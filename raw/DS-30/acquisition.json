@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-30",
+  "name": "Trails (City of Guelph)",
+  "custodian": "City of Guelph",
+  "licence": "Open Government Licence, City of Guelph, version 2.0",
+  "licence_source_url": "https://explore.guelph.ca/pages/open-data-license",
+  "source_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/21",
+  "acquisition_date": "2026-12-17",
+  "record_count": 2119,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 1913653,
+  "sha256": "2f9d0f4ffd81c04f85a9c664b0d783b50ebfd76de846cf0ed6ab5632b5be1f80",
+  "access_tier": "public",
+  "notes": "Hub item 4e1d3347e6e045a4bf3528cc65161c9b, owner GuelphGIS_cityofguelph, source City of Guelph; primary licence text captured from hub licence page item 4430c79729cf47968ffde39ed58771d4."
+}

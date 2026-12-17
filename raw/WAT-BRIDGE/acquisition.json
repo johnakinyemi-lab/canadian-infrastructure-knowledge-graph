@@ -1,0 +1,16 @@
+{
+  "dataset_id": "WAT-BRIDGE",
+  "name": "Bridges (City of Waterloo)",
+  "custodian": "City of Waterloo",
+  "licence": "Waterloo Open Data User Licence",
+  "licence_source_url": "https://data.waterloo.ca/pages/open-data-licence",
+  "source_url": "https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/Bridges/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 100,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 68450,
+  "sha256": "d5f8e8e918e52d6675c30cfa69df24607c841d7244a179f5cf6bb6ff980db6c0",
+  "access_tier": "public",
+  "notes": "Publisher confirmed OpenData_Waterloo / City of Waterloo in hub item; licenceInfo empty per item, primary licence text captured from hub licence page item 8844e3b457d2436cb1029e7470b2be8c."
+}

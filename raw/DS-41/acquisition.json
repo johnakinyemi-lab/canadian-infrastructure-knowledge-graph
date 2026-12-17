@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-41",
+  "name": "Open Database of Healthcare Facilities, pilot extract (Statistics Canada)",
+  "custodian": "Statistics Canada",
+  "licence": "Open Government Licence - Canada",
+  "licence_source_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "source_url": "https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/StatCan/OpenDatabaseHealthFacilities/MapServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 156,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 68352,
+  "sha256": "f2385ac1ec782aeb107ebfc9a45800fc63543813319611658337e63366d6da8a",
+  "access_tier": "public",
+  "notes": "Filtered to pilot envelope. Service describes version 1.0 (2020); version 2.0 (2026) download formats exist but direct file links were not fetchable in this session, so vintage is stated honestly. Provider field retained per record for attribution stack."
+}

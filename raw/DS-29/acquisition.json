@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-29",
+  "name": "City Facilities (City of Guelph)",
+  "custodian": "City of Guelph",
+  "licence": "Open Government Licence, City of Guelph, version 2.0",
+  "licence_source_url": "https://explore.guelph.ca/pages/open-data-license",
+  "source_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/32",
+  "acquisition_date": "2026-12-17",
+  "record_count": 24,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 8585,
+  "sha256": "bf79861422cbc1816b64945404721279bb806fe189ca75842ee653fdb970b49f",
+  "access_tier": "public",
+  "notes": "Hub item 40d2c446987840cda6a06c89e2971c34, owner GuelphGIS_cityofguelph, source City of Guelph; primary licence text captured from hub licence page item 4430c79729cf47968ffde39ed58771d4."
+}

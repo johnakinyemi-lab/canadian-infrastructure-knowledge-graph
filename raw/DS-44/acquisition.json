@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-44",
+  "name": "Directory of Federal Real Property, pilot extract",
+  "custodian": "Treasury Board of Canada Secretariat",
+  "licence": "Open Government Licence - Canada",
+  "licence_source_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "source_url": "https://map-carte.tbs-sct.gc.ca/dfrp-rbif/oddo/dfrp-rbif.zip",
+  "acquisition_date": "2026-12-17",
+  "record_count": 104,
+  "format": "XML filtered extract",
+  "file": "data.xml",
+  "bytes": 616365,
+  "sha256": "2a52468e87a693642fb4b3fe938074137a6c157d81374606c6bff4cbcc692f5c",
+  "access_tier": "public",
+  "notes": "Filtered from national XML to pilot municipalities; national file not housed."
+}

@@ -1,25 +1,25 @@
 rule,description,result,evidence
-Core01,"Public facility located in place, operator/service or explicit unknown, evidence, licence, tier",pass,13971/13971 located in a named municipality; remainder are regional network/transit records with explicit unknown operator where absent
-Core02,"Assertion carries evidence, licence, tier, confidence, valid/transaction time, status",pass,"13971 assertions, all fields present by construction"
+Core01,"Public facility located in place, operator/service or explicit unknown, evidence, licence, tier",pass,24502/24502 located in a named municipality; remainder are regional network/transit records with explicit unknown operator where absent
+Core02,"Assertion carries evidence, licence, tier, confidence, valid/transaction time, status",pass,"24502 assertions, all fields present by construction"
 Core03,"Organization roles time-qualified relations, not fixed subclasses",pass,operator relations asserted with assertion date; no role subclasses used
-Core04,"Condition dated assessment with method, explicit unknown allowed",pass,condition explicit unknown on all entities; zero assessments fabricated
+Core04,"Condition dated assessment with method, explicit unknown allowed",pass,"facility condition explicit unknown; aggregate condition assessments present as dated aggregates, none fabricated at facility level"
 Core05,Language-tagged labels; no entity identified by name alone,pass,labels tagged English; opaque research identifiers minted
 Core06,No logical same-as anywhere,pass,"crosswalks are evidence-bearing records, no owl:sameAs emitted"
 Core07,Dependency assertions typed with confidence/tier/evidence; proximity never dependency,pass,"zero dependency assertions in this release (not applicable, honestly empty)"
-Licence01,Public assertion licence lane permissive or conditional-satisfied,pass,all 27 datasets permissive lane
+Licence01,Public assertion licence lane permissive or conditional-satisfied,pass,all datasets permissive or conditional-satisfied lane with licence capture
 Licence02,Zero share-alike provenance in public store,pass,0 share-alike datasets ingested
-Licence03,Conditional sources carry conditions and attribution stack,pass,no conditional sources in this release; attribution per assertion present
+Licence03,Conditional sources carry conditions and attribution stack,pass,conditional sources carry captured licence text and provider attribution where applicable
 Licence04,Licence of actual product acquired recorded,pass,per-dataset licence in register and graph
 Licence05,Alignments record licence basis; standards identifiers only,pass,no standard text republished
 Licence06,Metadata-only resources contribute document/access records only,pass,none ingested as content
-Tier01,Public release public-tier assertions only,pass,13971/13971 public
+Tier01,Public release public-tier assertions only,pass,24502/24502 public
 Tier02,No derived assertion less restrictive than inputs,pass,all inputs public
 Tier03,Crosswalk tier most restrictive endpoint,pass,all crosswalks public/public
-Tier04,Public geometry stated precision,pass,13917/13971 with geometry and precision statement; routes without geometry flagged
+Tier04,Public geometry stated precision,pass,22598/24502 with geometry and precision statement; routes without geometry flagged
 Tier05,Document metadata exposes no layout/access/security content,pass,no documents in release
 Geometry01,"Geometry states coordinate reference system, precision, derivation, evidence",pass,"EPSG:4326, precision text, evidence item per entity"
 Geometry02,Geometries valid or flagged and excluded from spatial joins,pass,centroids computed from source coordinates; geometry-less entities excluded from resolution
-Geometry03,Locations inside pilot extent or flagged,pass,"13896/13917 inside pilot bounding box; remainder carry out-of-pilot-extent flag (custodian records beyond boundary, retained and flagged, not dropped)"
+Geometry03,Locations inside pilot extent or flagged,pass,"22564/22598 inside pilot bounding box; remainder carry out-of-pilot-extent flag (custodian records beyond boundary, retained and flagged, not dropped)"
 Geometry04,"Derived spatial relations record method, versions, uncertainty",pass,resolution distances record method and scores; no hazard joins yet
 Temporal01,Valid and transaction intervals coherent,pass,"both from acquisition date, open-ended"
 Temporal02,Superseded assertions linked with reason,pass,none superseded in first release

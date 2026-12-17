@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-35",
+  "name": "EMS Locations (City of Guelph)",
+  "custodian": "City of Guelph",
+  "licence": "Open Government Licence, City of Guelph, version 2.0",
+  "licence_source_url": "https://explore.guelph.ca/pages/open-data-license",
+  "source_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData2/FeatureServer/8",
+  "acquisition_date": "2026-12-17",
+  "record_count": 30,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 15777,
+  "sha256": "e260f9e241de22b520369b9d29fe9183676a8f4b1cc7c9234e478a2c39210498",
+  "access_tier": "public",
+  "notes": "Hub item 82197ff456b541ac8dd143d6ed0dd88d, owner GuelphGIS_cityofguelph, source City of Guelph; primary licence text captured from hub licence page item 4430c79729cf47968ffde39ed58771d4."
+}

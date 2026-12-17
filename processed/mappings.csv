@@ -1,244 +1,433 @@
 dataset_id,concept,source_field,ontology_target,mapping_version,licence,access_tier
-DS-01,class,DS-01,WarmingCoolingSpace,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-01,name,Name,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-01,identifier,OBJECTID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-01,operator/owner,Owner,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-01,municipality,Municipality,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-01,address,FullAddress,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-01,status,LifeStatus,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-01,type,FacilityType,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-01,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-02,class,DS-02,ChildCareCentre,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-02,name,FacilityName,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-02,identifier,FacilityMasterID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-02,operator/owner,,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-02,municipality,SiteCity,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-02,address,SiteStreet,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-02,status,,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-02,type,Category,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-02,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-06,class,DS-06,TransitStation,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-06,name,Street;CrossStreet,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-06,identifier,StopID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-06,operator/owner,,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-06,municipality,Municipality,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-06,address,Street;CrossStreet,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-06,status,Status,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-06,type,,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-06,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-04,class,DS-04,TransitStation,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-04,name,StopName,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-04,identifier,OBJECTID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-04,operator/owner,,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-04,municipality,Municipality,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-04,address,StopLocation,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-04,status,StopStatus,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-04,type,,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-04,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-07,class,DS-07,Network,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-07,name,FullName,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-07,identifier,RouteID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-07,operator/owner,,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-07,municipality,City,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-07,address,,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-07,status,,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-07,type,Type,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-07,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-05,class,DS-05,Network,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-05,name,,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-05,identifier,OBJECTID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-05,operator/owner,,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-05,municipality,,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-05,address,,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-05,status,RouteStatus,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-05,type,RouteLocationStage1,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-05,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-LIB,class,RW-LIB,Library,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-LIB,name,Name,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-LIB,identifier,OBJECTID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-LIB,operator/owner,Organization,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-LIB,municipality,Municipality,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-LIB,address,Address,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-LIB,status,,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-LIB,type,,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-LIB,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-ELEM,class,RW-ELEM,School,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-ELEM,name,SchoolName,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-ELEM,identifier,SchoolID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-ELEM,operator/owner,SchoolBoard,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-ELEM,municipality,Municipality,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-ELEM,address,Address,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-ELEM,status,,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-ELEM,type,Type,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-ELEM,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-SEC,class,RW-SEC,School,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-SEC,name,SchoolName,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-SEC,identifier,SchoolID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-SEC,operator/owner,SchoolBoard,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-SEC,municipality,Municipality,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-SEC,address,Address,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-SEC,status,,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-SEC,type,Type,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-SEC,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-COMM,class,RW-COMM,CommunityCentre,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-COMM,name,Name,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-COMM,identifier,OBJECTID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-COMM,operator/owner,,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-COMM,municipality,Municipality,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-COMM,address,Address,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-COMM,status,,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-COMM,type,,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-COMM,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-CHILD,class,RW-CHILD,ChildCareCentre,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-CHILD,name,Name,label,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-CHILD,identifier,OBJECTID,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-CHILD,operator/owner,Operator,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-CHILD,municipality,City,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-CHILD,address,Address,address text,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-CHILD,status,,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-CHILD,type,ProviderType,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-RW-CHILD,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence version 2.0,public
-DS-10,class,DS-10,Park,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-10,name,PARK,label,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-10,identifier,PARKID,custodian identifier object,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-10,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-10,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-10,address,CIVIC_NO;STREET,address text,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-10,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-10,type,CATEGORY,type code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-10,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-11,class,DS-11,Playground,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-11,name,LANDMARK,label,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-11,identifier,LANDMARKID,custodian identifier object,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-11,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-11,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-11,address,CIVIC_NO;STREET,address text,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-11,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-11,type,CATEGORY,type code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-11,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-COMM,class,KIT-COMM,CommunityCentre,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-COMM,name,LANDMARK,label,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-COMM,identifier,LANDMARKID,custodian identifier object,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-COMM,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-COMM,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-COMM,address,CIVIC_NO;STREET,address text,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-COMM,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-COMM,type,CATEGORY,type code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-COMM,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-13,class,DS-13,School,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-13,name,LANDMARK,label,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-13,identifier,LANDMARKID,custodian identifier object,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-13,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-13,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-13,address,CIVIC_NO;STREET,address text,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-13,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-13,type,CATEGORY,type code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-13,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-14,class,DS-14,Facility,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-14,name,LANDMARK,label,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-14,identifier,LANDMARKID,custodian identifier object,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-14,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-14,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-14,address,CIVIC_NO;STREET,address text,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-14,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-14,type,CATEGORY,type code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-14,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-17,class,DS-17,Arena,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-17,name,LANDMARK,label,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-17,identifier,LANDMARKID,custodian identifier object,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-17,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-17,municipality,MUNICIPALITY,locatedIn place,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-17,address,CIVIC_NO;STREET,address text,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-17,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-17,type,CATEGORY,type code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-17,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-15,class,DS-15,Asset,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-15,name,NAME_DESC,label,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-15,identifier,BRIDGEOSIMID,custodian identifier object,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-15,operator/owner,,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-15,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-15,address,ROAD_DESC,address text,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-15,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-15,type,STRUCTURE_TYPE,type code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-15,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-TRAILS,class,KIT-TRAILS,Trail,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-TRAILS,name,ROUTE_NAME_1;ROUTE_NAME_2,label,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-TRAILS,identifier,ACTIVETRANSPORTID,custodian identifier object,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-TRAILS,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-TRAILS,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-TRAILS,address,STREET,address text,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-TRAILS,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-TRAILS,type,CATEGORY,type code list entry,phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-KIT-TRAILS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
-DS-23,class,DS-23,Park,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-23,name,PARK_NAME,label,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-23,identifier,OBJECTID,custodian identifier object,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-23,operator/owner,,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-23,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-23,address,,address text,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-23,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-23,type,,type code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-23,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-27,class,DS-27,HeritageFacility,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-27,name,NAME,label,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-27,identifier,OBJECTID,custodian identifier object,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-27,operator/owner,,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-27,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-27,address,,address text,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-27,status,,status code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-27,type,,type code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-27,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-25,class,DS-25,Trail,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-25,name,TRAIL_NAME,label,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-25,identifier,TRAILID,custodian identifier object,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-25,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-25,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-25,address,STREET_NAME,address text,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-25,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-25,type,TRAIL_TYPE,type code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-25,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-SCHOOLS,class,CAM-SCHOOLS,School,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-SCHOOLS,name,SHORT_NAME;MAP_LABEL,label,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-SCHOOLS,identifier,SCHOOL_ID,custodian identifier object,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-SCHOOLS,operator/owner,BOARD,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-SCHOOLS,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-SCHOOLS,address,ADDRESS,address text,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-SCHOOLS,status,STATUS,status code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-SCHOOLS,type,SCHOOL_TYPE,type code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-SCHOOLS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-ARENAS,class,CAM-ARENAS,Arena,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-ARENAS,name,FACILITY_NAME,label,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-ARENAS,identifier,OBJECTID,custodian identifier object,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-ARENAS,operator/owner,,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-ARENAS,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-ARENAS,address,,address text,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-ARENAS,status,,status code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-ARENAS,type,,type code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-ARENAS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-POOLS,class,CAM-POOLS,RecreationFacility,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-POOLS,name,POOL_NAME,label,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-POOLS,identifier,POOL_ID,custodian identifier object,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-POOLS,operator/owner,,operatedBy or explicit unknown,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-POOLS,municipality,,locatedIn place,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-POOLS,address,ADDRESS,address text,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-POOLS,status,,status code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-POOLS,type,POOL_TYPE,type code list entry,phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-CAM-POOLS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,"Open Government Licence, City of Cambridge, version 2.1",public
-DS-08a,class,DS-08a,TransitStation,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08a,name,stop_name,label,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08a,identifier,stop_id,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08a,operator/owner,,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08a,municipality,,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08a,address,,address text,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08a,status,,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08a,type,,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08a,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08b,class,DS-08b,TransitStation,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08b,name,stop_name,label,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08b,identifier,stop_id,custodian identifier object,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08b,operator/owner,,operatedBy or explicit unknown,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08b,municipality,,locatedIn place,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08b,address,,address text,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08b,status,,status code list entry,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08b,type,,type code list entry,phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
-DS-08b,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2b-v1,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-01,class,DS-01,WarmingCoolingSpace,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-01,name,Name,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-01,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-01,operator/owner,Owner,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-01,municipality,Municipality,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-01,address,FullAddress,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-01,status,LifeStatus,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-01,type,FacilityType,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-01,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-02,class,DS-02,ChildCareCentre,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-02,name,FacilityName,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-02,identifier,FacilityMasterID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-02,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-02,municipality,SiteCity,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-02,address,SiteStreet,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-02,status,,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-02,type,Category,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-02,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-06,class,DS-06,TransitStation,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-06,name,Street;CrossStreet,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-06,identifier,StopID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-06,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-06,municipality,Municipality,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-06,address,Street;CrossStreet,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-06,status,Status,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-06,type,,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-06,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-04,class,DS-04,TransitStation,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-04,name,StopName,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-04,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-04,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-04,municipality,Municipality,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-04,address,StopLocation,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-04,status,StopStatus,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-04,type,,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-04,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-07,class,DS-07,Network,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-07,name,FullName,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-07,identifier,RouteID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-07,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-07,municipality,City,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-07,address,,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-07,status,,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-07,type,Type,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-07,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-05,class,DS-05,Network,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-05,name,,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-05,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-05,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-05,municipality,,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-05,address,,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-05,status,RouteStatus,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-05,type,RouteLocationStage1,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-05,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-LIB,class,RW-LIB,Library,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-LIB,name,Name,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-LIB,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-LIB,operator/owner,Organization,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-LIB,municipality,Municipality,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-LIB,address,Address,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-LIB,status,,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-LIB,type,,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-LIB,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-ELEM,class,RW-ELEM,School,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-ELEM,name,SchoolName,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-ELEM,identifier,SchoolID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-ELEM,operator/owner,SchoolBoard,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-ELEM,municipality,Municipality,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-ELEM,address,Address,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-ELEM,status,,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-ELEM,type,Type,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-ELEM,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-SEC,class,RW-SEC,School,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-SEC,name,SchoolName,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-SEC,identifier,SchoolID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-SEC,operator/owner,SchoolBoard,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-SEC,municipality,Municipality,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-SEC,address,Address,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-SEC,status,,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-SEC,type,Type,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-SEC,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-COMM,class,RW-COMM,CommunityCentre,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-COMM,name,Name,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-COMM,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-COMM,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-COMM,municipality,Municipality,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-COMM,address,Address,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-COMM,status,,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-COMM,type,,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-COMM,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-CHILD,class,RW-CHILD,ChildCareCentre,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-CHILD,name,Name,label,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-CHILD,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-CHILD,operator/owner,Operator,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-CHILD,municipality,City,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-CHILD,address,Address,address text,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-CHILD,status,,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-CHILD,type,ProviderType,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+RW-CHILD,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence version 2.0,public
+DS-10,class,DS-10,Park,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-10,name,PARK,label,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-10,identifier,PARKID,custodian identifier object,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-10,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-10,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-10,address,CIVIC_NO;STREET,address text,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-10,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-10,type,CATEGORY,type code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-10,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-11,class,DS-11,Playground,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-11,name,LANDMARK,label,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-11,identifier,LANDMARKID,custodian identifier object,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-11,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-11,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-11,address,CIVIC_NO;STREET,address text,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-11,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-11,type,CATEGORY,type code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-11,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-COMM,class,KIT-COMM,CommunityCentre,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-COMM,name,LANDMARK,label,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-COMM,identifier,LANDMARKID,custodian identifier object,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-COMM,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-COMM,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-COMM,address,CIVIC_NO;STREET,address text,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-COMM,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-COMM,type,CATEGORY,type code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-COMM,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-13,class,DS-13,School,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-13,name,LANDMARK,label,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-13,identifier,LANDMARKID,custodian identifier object,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-13,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-13,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-13,address,CIVIC_NO;STREET,address text,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-13,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-13,type,CATEGORY,type code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-13,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-14,class,DS-14,Facility,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-14,name,LANDMARK,label,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-14,identifier,LANDMARKID,custodian identifier object,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-14,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-14,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-14,address,CIVIC_NO;STREET,address text,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-14,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-14,type,CATEGORY,type code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-14,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-17,class,DS-17,Arena,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-17,name,LANDMARK,label,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-17,identifier,LANDMARKID,custodian identifier object,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-17,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-17,municipality,MUNICIPALITY,locatedIn place,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-17,address,CIVIC_NO;STREET,address text,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-17,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-17,type,CATEGORY,type code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-17,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-15,class,DS-15,Asset,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-15,name,NAME_DESC,label,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-15,identifier,BRIDGEOSIMID,custodian identifier object,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-15,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-15,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-15,address,ROAD_DESC,address text,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-15,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-15,type,STRUCTURE_TYPE,type code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-15,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-TRAILS,class,KIT-TRAILS,Trail,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-TRAILS,name,ROUTE_NAME_1;ROUTE_NAME_2,label,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-TRAILS,identifier,ACTIVETRANSPORTID,custodian identifier object,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-TRAILS,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-TRAILS,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-TRAILS,address,STREET,address text,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-TRAILS,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-TRAILS,type,CATEGORY,type code list entry,phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+KIT-TRAILS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, Corporation of the City of Kitchener, version 1.0",public
+DS-23,class,DS-23,Park,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-23,name,PARK_NAME,label,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-23,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-23,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-23,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-23,address,,address text,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-23,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-23,type,,type code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-23,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-27,class,DS-27,HeritageFacility,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-27,name,NAME,label,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-27,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-27,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-27,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-27,address,,address text,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-27,status,,status code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-27,type,,type code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-27,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-25,class,DS-25,Trail,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-25,name,TRAIL_NAME,label,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-25,identifier,TRAILID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-25,operator/owner,OWNERSHIP,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-25,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-25,address,STREET_NAME,address text,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-25,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-25,type,TRAIL_TYPE,type code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-25,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-SCHOOLS,class,CAM-SCHOOLS,School,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-SCHOOLS,name,SHORT_NAME;MAP_LABEL,label,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-SCHOOLS,identifier,SCHOOL_ID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-SCHOOLS,operator/owner,BOARD,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-SCHOOLS,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-SCHOOLS,address,ADDRESS,address text,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-SCHOOLS,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-SCHOOLS,type,SCHOOL_TYPE,type code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-SCHOOLS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-ARENAS,class,CAM-ARENAS,Arena,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-ARENAS,name,FACILITY_NAME,label,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-ARENAS,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-ARENAS,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-ARENAS,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-ARENAS,address,,address text,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-ARENAS,status,,status code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-ARENAS,type,,type code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-ARENAS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-POOLS,class,CAM-POOLS,RecreationFacility,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-POOLS,name,POOL_NAME,label,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-POOLS,identifier,POOL_ID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-POOLS,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-POOLS,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-POOLS,address,ADDRESS,address text,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-POOLS,status,,status code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-POOLS,type,POOL_TYPE,type code list entry,phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+CAM-POOLS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Cambridge, version 2.1",public
+DS-08a,class,DS-08a,TransitStation,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08a,name,stop_name,label,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08a,identifier,stop_id,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08a,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08a,municipality,,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08a,address,,address text,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08a,status,,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08a,type,,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08a,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08b,class,DS-08b,TransitStation,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08b,name,stop_name,label,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08b,identifier,stop_id,custodian identifier object,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08b,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08b,municipality,,locatedIn place,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08b,address,,address text,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08b,status,,status code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08b,type,,type code list entry,phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-08b,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Region of Waterloo Open Data Licence (via Grand River Transit open data page),public
+DS-18,class,DS-18,Park,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-18,name,PARK_NAME,label,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-18,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-18,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-18,municipality,,locatedIn place,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-18,address,ADDRESS,address text,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-18,status,,status code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-18,type,PARK_TYPE,type code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-18,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-19,class,DS-19,Trail,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-19,name,TRAIL_NAME,label,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-19,identifier,ASSET_ID,custodian identifier object,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-19,operator/owner,OWNER,operatedBy or explicit unknown,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-19,municipality,,locatedIn place,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-19,address,,address text,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-19,status,LIFECYCLESTATUS,status code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-19,type,PATH_TYPE,type code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-19,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-20,class,DS-20,RecreationFacility,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-20,name,NAME,label,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-20,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-20,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-20,municipality,,locatedIn place,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-20,address,ADDRESS,address text,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-20,status,,status code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-20,type,TYPE,type code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-20,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-21,class,DS-21,Trail,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-21,name,TRAIL_NAME,label,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-21,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-21,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-21,municipality,,locatedIn place,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-21,address,,address text,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-21,status,STATUS,status code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-21,type,FACILITY,type code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-21,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-PLAY,class,WAT-PLAY,Playground,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-PLAY,name,PLAYGROUND_NAME;PARK_NAME,label,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-PLAY,identifier,ASSET_ID,custodian identifier object,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-PLAY,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-PLAY,municipality,,locatedIn place,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-PLAY,address,,address text,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-PLAY,status,LIFECYCLESTATUS,status code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-PLAY,type,SURFACE_TYPE,type code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-PLAY,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-BRIDGE,class,WAT-BRIDGE,Asset,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-BRIDGE,name,NAME;LOCATION,label,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-BRIDGE,identifier,BRIDGEID,custodian identifier object,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-BRIDGE,operator/owner,OWNER,operatedBy or explicit unknown,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-BRIDGE,municipality,,locatedIn place,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-BRIDGE,address,ROAD_NAME,address text,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-BRIDGE,status,LIFECYCLESTATUS,status code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-BRIDGE,type,BRIDGETYPE,type code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-BRIDGE,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-SPORTS,class,WAT-SPORTS,RecreationFacility,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-SPORTS,name,,label,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-SPORTS,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-SPORTS,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-SPORTS,municipality,,locatedIn place,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-SPORTS,address,,address text,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-SPORTS,status,,status code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-SPORTS,type,LAYER,type code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-SPORTS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-ROADS,class,WAT-ROADS,Network,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-ROADS,name,STREET_NAME,label,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-ROADS,identifier,SEGMENT_ID,custodian identifier object,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-ROADS,operator/owner,OWNED_BY,operatedBy or explicit unknown,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-ROADS,municipality,LEFT_MUNICIPALITY,locatedIn place,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-ROADS,address,FROM_STREET;TO_STREET,address text,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-ROADS,status,STATUS_PHYSICAL,status code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-ROADS,type,STREET_TYPE,type code list entry,phase2-closure-v2,Waterloo Open Data User Licence,public
+WAT-ROADS,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Waterloo Open Data User Licence,public
+DS-28,class,DS-28,Park,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-28,name,Name;ParkName,label,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-28,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-28,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-28,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-28,address,Address,address text,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-28,status,ParkStatus,status code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-28,type,,type code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-28,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-29,class,DS-29,CommunityCentre,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-29,name,NAME,label,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-29,identifier,GPID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-29,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-29,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-29,address,ADDRESS,address text,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-29,status,,status code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-29,type,CATEGORY,type code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-29,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-30,class,DS-30,Trail,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-30,name,Trail_Name,label,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-30,identifier,Trail_ID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-30,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-30,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-30,address,,address text,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-30,status,Winter_Maintenance,status code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-30,type,Surface_Type,type code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-30,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-31,class,DS-31,RecreationFacility,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-31,name,FieldName,label,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-31,identifier,FieldID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-31,operator/owner,Ownership,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-31,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-31,address,,address text,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-31,status,Status,status code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-31,type,Type,type code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-31,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-32,class,DS-32,RecreationFacility,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-32,name,CourtName,label,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-32,identifier,CourtID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-32,operator/owner,Ownership,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-32,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-32,address,,address text,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-32,status,Status,status code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-32,type,Type,type code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-32,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-33,class,DS-33,School,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-33,name,NAME,label,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-33,identifier,GPID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-33,operator/owner,BOARD,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-33,municipality,,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-33,address,ADDRESS,address text,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-33,status,STATUS,status code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-33,type,TYPE,type code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-33,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-34,class,DS-34,Facility,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-34,name,FacilityName,label,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-34,identifier,FSGISID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-34,operator/owner,OwnedBy,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-34,municipality,Municipality,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-34,address,Address,address text,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-34,status,Status,status code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-34,type,,type code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-34,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-35,class,DS-35,Facility,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-35,name,STATION;LOCATE,label,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-35,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-35,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-35,municipality,MUN,locatedIn place,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-35,address,ADDRESS,address text,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-35,status,,status code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-35,type,TYPE,type code list entry,phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-35,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,"Open Government Licence, City of Guelph, version 2.0",public
+DS-41,class,DS-41,HealthFacility,phase2-closure-v2,Open Government Licence - Canada,public
+DS-41,name,name_nom,label,phase2-closure-v2,Open Government Licence - Canada,public
+DS-41,identifier,OBJECTID,custodian identifier object,phase2-closure-v2,Open Government Licence - Canada,public
+DS-41,operator/owner,provider,operatedBy or explicit unknown,phase2-closure-v2,Open Government Licence - Canada,public
+DS-41,municipality,city_ville,locatedIn place,phase2-closure-v2,Open Government Licence - Canada,public
+DS-41,address,address,address text,phase2-closure-v2,Open Government Licence - Canada,public
+DS-41,status,,status code list entry,phase2-closure-v2,Open Government Licence - Canada,public
+DS-41,type,facility_type,type code list entry,phase2-closure-v2,Open Government Licence - Canada,public
+DS-41,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Open Government Licence - Canada,public
+ONT-EMERG,class,ONT-EMERG,HazardEvent,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-EMERG,name,EVENT_TYPE;DISTRICT_NAME,label,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-EMERG,identifier,OGF_ID,custodian identifier object,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-EMERG,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-EMERG,municipality,DISTRICT_NAME,locatedIn place,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-EMERG,address,,address text,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-EMERG,status,EVENT_YEAR,status code list entry,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-EMERG,type,EVENT_TYPE,type code list entry,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-EMERG,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-MONITOR,class,ONT-MONITOR,ObservationStation,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-MONITOR,name,STATION_NAME,label,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-MONITOR,identifier,OGF_ID,custodian identifier object,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-MONITOR,operator/owner,NETWORK_NAME,operatedBy or explicit unknown,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-MONITOR,municipality,,locatedIn place,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-MONITOR,address,,address text,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-MONITOR,status,,status code list entry,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-MONITOR,type,DATA_COLLECTION_METHOD,type code list entry,phase2-closure-v2,Open Government Licence - Ontario,public
+ONT-MONITOR,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Open Government Licence - Ontario,public
+DS-44,class,DS-44,GovernmentFacility,phase2-closure-v2,Open Government Licence - Canada,public
+DS-44,name,Property_Name_E,label,phase2-closure-v2,Open Government Licence - Canada,public
+DS-44,identifier,Property_Number,custodian identifier object,phase2-closure-v2,Open Government Licence - Canada,public
+DS-44,operator/owner,Custodian_Name,operatedBy or explicit unknown,phase2-closure-v2,Open Government Licence - Canada,public
+DS-44,municipality,Municipality_E,locatedIn place,phase2-closure-v2,Open Government Licence - Canada,public
+DS-44,address,Address_E,address text,phase2-closure-v2,Open Government Licence - Canada,public
+DS-44,status,,status code list entry,phase2-closure-v2,Open Government Licence - Canada,public
+DS-44,type,Primary_Use_E,type code list entry,phase2-closure-v2,Open Government Licence - Canada,public
+DS-44,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Open Government Licence - Canada,public
+STATCAN-COND,class,STATCAN-COND,ConditionAssessment,phase2-closure-v2,Open Government Licence - Canada,public
+STATCAN-COND,name,Core public infrastructure assets,label,phase2-closure-v2,Open Government Licence - Canada,public
+STATCAN-COND,identifier,COORDINATE,custodian identifier object,phase2-closure-v2,Open Government Licence - Canada,public
+STATCAN-COND,operator/owner,,operatedBy or explicit unknown,phase2-closure-v2,Open Government Licence - Canada,public
+STATCAN-COND,municipality,GEO,locatedIn place,phase2-closure-v2,Open Government Licence - Canada,public
+STATCAN-COND,address,,address text,phase2-closure-v2,Open Government Licence - Canada,public
+STATCAN-COND,status,Overall physical condition of assets,status code list entry,phase2-closure-v2,Open Government Licence - Canada,public
+STATCAN-COND,type,Public organizations,type code list entry,phase2-closure-v2,Open Government Licence - Canada,public
+STATCAN-COND,geometry,geometry,"centroid plus simplified Well-Known Text, precision stated",phase2-closure-v2,Open Government Licence - Canada,public

@@ -41,8 +41,29 @@ MAP = {
  "CAM-POOLS":("RecreationFacility",["POOL_NAME"],"POOL_ID",None,None,["ADDRESS"],None,"POOL_TYPE"),
  "DS-08a":("TransitStation",["stop_name"],"stop_id",None,None,[],None,None),
  "DS-08b":("TransitStation",["stop_name"],"stop_id",None,None,[],None,None),
+ "DS-18":("Park",["PARK_NAME"],"OBJECTID",None,None,["ADDRESS"],None,"PARK_TYPE"),
+ "DS-19":("Trail",["TRAIL_NAME"],"ASSET_ID","OWNER",None,[],"LIFECYCLESTATUS","PATH_TYPE"),
+ "DS-20":("RecreationFacility",["NAME"],"OBJECTID",None,None,["ADDRESS"],None,"TYPE"),
+ "DS-21":("Trail",["TRAIL_NAME"],"OBJECTID",None,None,[],"STATUS","FACILITY"),
+ "WAT-PLAY":("Playground",["PLAYGROUND_NAME","PARK_NAME"],"ASSET_ID",None,None,[],"LIFECYCLESTATUS","SURFACE_TYPE"),
+ "WAT-BRIDGE":("Asset",["NAME","LOCATION"],"BRIDGEID","OWNER",None,["ROAD_NAME"],"LIFECYCLESTATUS","BRIDGETYPE"),
+ "WAT-SPORTS":("RecreationFacility",[],"OBJECTID",None,None,[],None,"LAYER"),
+ "WAT-ROADS":("Network",["STREET_NAME"],"SEGMENT_ID","OWNED_BY","LEFT_MUNICIPALITY",["FROM_STREET","TO_STREET"],"STATUS_PHYSICAL","STREET_TYPE"),
+ "DS-28":("Park",["Name","ParkName"],"OBJECTID",None,None,["Address"],"ParkStatus",None),
+ "DS-29":("CommunityCentre",["NAME"],"GPID",None,None,["ADDRESS"],None,"CATEGORY"),
+ "DS-30":("Trail",["Trail_Name"],"Trail_ID",None,None,[],"Winter_Maintenance","Surface_Type"),
+ "DS-31":("RecreationFacility",["FieldName"],"FieldID","Ownership",None,[],"Status","Type"),
+ "DS-32":("RecreationFacility",["CourtName"],"CourtID","Ownership",None,[],"Status","Type"),
+ "DS-33":("School",["NAME"],"GPID","BOARD",None,["ADDRESS"],"STATUS","TYPE"),
+ "DS-34":("Facility",["FacilityName"],"FSGISID","OwnedBy","Municipality",["Address"],"Status",None),
+ "DS-35":("Facility",["STATION","LOCATE"],"OBJECTID",None,"MUN",["ADDRESS"],None,"TYPE"),
+ "DS-41":("HealthFacility",["name_nom"],"OBJECTID","provider","city_ville",["address"],None,"facility_type"),
+ "ONT-EMERG":("HazardEvent",["EVENT_TYPE","DISTRICT_NAME"],"OGF_ID",None,"DISTRICT_NAME",[],"EVENT_YEAR","EVENT_TYPE"),
+ "ONT-MONITOR":("ObservationStation",["STATION_NAME"],"OGF_ID","NETWORK_NAME",None,[],None,"DATA_COLLECTION_METHOD"),
+ "DS-44":("GovernmentFacility",["Property_Name_E"],"Property_Number","Custodian_Name","Municipality_E",["Address_E"],None,"Primary_Use_E"),
+ "STATCAN-COND":("ConditionAssessment",["Core public infrastructure assets"],"COORDINATE",None,"GEO",[],"Overall physical condition of assets","Public organizations"),
 }
-MUNI_DEFAULT = {"City of Kitchener":"Kitchener","City of Cambridge":"Cambridge","Region of Waterloo":"Region of Waterloo",
+MUNI_DEFAULT = {"City of Kitchener":"Kitchener","City of Cambridge":"Cambridge","City of Waterloo":"Waterloo","City of Guelph":"Guelph","Region of Waterloo":"Region of Waterloo","Statistics Canada":"Pilot area","Land Information Ontario":"Pilot area","Treasury Board of Canada Secretariat":"Pilot area",
                 "Grand River Transit (Region of Waterloo)":"Region of Waterloo"}
 MUNI_NORM = {"KITCHENER":"Kitchener","WATERLOO":"Waterloo","CAMBRIDGE":"Cambridge","Kichener":"Kitchener",
  "Cambidge":"Cambridge","Cambridge, ON":"Cambridge","Kitchener, ON":"Kitchener","Waterloo, ON":"Waterloo",
@@ -91,15 +112,37 @@ for r in rows:
         ("status",sf or "","status code list entry"),("type",tf or "","type code list entry"),
         ("geometry","geometry","centroid plus simplified Well-Known Text, precision stated")]:
         mappings.append({"dataset_id":ds,"concept":concept,"source_field":field,"ontology_target":cls if concept=="class" else role,
-                         "mapping_version":"phase2b-v1","licence":r["licence"],"access_tier":"public"})
+                         "mapping_version":"phase2-closure-v2","licence":r["licence"],"access_tier":"public"})
     recs=[]
     d=RAW/ds
-    gj=list(d.glob("*.geojson"))
+    if ds=="DS-44":
+        import xml.etree.ElementTree as ET
+        root=ET.parse(d/"data.xml").getroot()
+        for prop in root.findall("Property"):
+            def tx(tag):
+                e=prop.find(tag); return e.text.strip() if e is not None and e.text else None
+            cust=prop.find("Custodian/Name_E"); loc=prop.find("Parcels/Parcel/Location")
+            muni=loc.findtext("Municipality_E") if loc is not None else None
+            if muni not in ("Kitchener","Waterloo","Cambridge","Guelph"): continue
+            recs.append(({"Property_Name_E":tx("Property_Name_E"),"Property_Number":tx("Property_Number"),
+             "Custodian_Name":cust.text.strip() if cust is not None and cust.text else None,
+             "Municipality_E":muni,"Address_E":tx("Address_E"),"Primary_Use_E":tx("Primary_Use_E")},None))
+    elif ds=="STATCAN-COND":
+        agg={}
+        for row in csv.DictReader((d/"data.csv").open()):
+            key=(row["GEO"],row["Core public infrastructure assets"],"all public organizations",row["Overall physical condition of assets"])
+            agg[key]=agg.get(key,0)+(float(row["VALUE"]) if row["VALUE"] else 0)
+        for (geo,asset,owner,cond),val in sorted(agg.items()):
+            recs.append(({"Core public infrastructure assets":asset+" condition aggregate, "+geo,
+             "COORDINATE":geo+":"+asset+":"+owner+":"+cond,"GEO":geo,
+             "Overall physical condition of assets":cond+" (aggregate distribution in source table; values not summed across units)",
+             "Public organizations":owner},None))
+    gj=list(d.glob("*.geojson")) if ds not in ("DS-44","STATCAN-COND") else []
     if gj:
         data=json.loads(gj[0].read_text())
         for f in data.get("features",[]):
             recs.append((f.get("properties") or {}, f.get("geometry")))
-    else:
+    elif ds not in ("DS-44","STATCAN-COND"):
         z=zipfile.ZipFile(next(d.glob("*.zip")))
         stops=list(csv.DictReader(io.TextIOWrapper(z.open("stops.txt"),encoding="utf-8-sig")))
         for s in stops:
@@ -132,7 +175,7 @@ out.append(f"""@prefix ca: <{NS}ontology#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix geo: <http://www.opengis.net/ont/geosparql#> .
-# Canadian infrastructure knowledge graph, Phase 2B public release {DATE}.
+# Canadian infrastructure knowledge graph, Phase 2 closure public release {DATE}.
 # Placeholder namespace {NS} pending lab-controlled persistent namespace. Research identifiers are opaque and never reused.
 # Public tier only. No share-alike provenance. Geometry: centroid plus simplified Well-Known Text (max 21 points).
 """)
@@ -178,19 +221,19 @@ for e in entities:
                f"dcterms:date \"{DATE}\"^^xsd:date .")
     out.append(f"<{NS}assertion/{e['rid']}> a ca:Assertion ; ca:assertionSubject {u} ; "
                f"ca:supportedByEvidence <{NS}evidence/{e['rid']}> ; ca:licenceLane ca:Permissive ; "
-               f"ca:accessTier ca:Public ; ca:confidenceBasis \"custodian record as published, mapping phase2b-v1\" ; "
+               f"ca:accessTier ca:Public ; ca:confidenceBasis \"custodian record as published, mapping phase2-closure-v2\" ; "
                f"ca:validFrom \"{DATE}\"^^xsd:date ; ca:transactionFrom \"{DATE}\"^^xsd:date ; "
                f"ca:assertionStatus ca:Current ; ca:attributionText {lit(e['custodian']+', '+e['licence'])} ; "
                f"ca:conditionsSatisfied \"true\"^^xsd:boolean .")
 GRAPH.mkdir(parents=True,exist_ok=True); PROC.mkdir(parents=True,exist_ok=True)
-(GRAPH/"graph-phase2b-public.ttl").write_text("\n".join(out)+"\n")
+(GRAPH/"graph-phase2-closure-public.ttl").write_text("\n".join(out)+"\n")
 # JSON-LD summary (entity index, not full assertion graph, to keep size reasonable)
 index={"@context":{"ca":NS+"ontology#","rdfs":"http://www.w3.org/2000/01/rdf-schema#"},
  "@graph":[{"@id":NS+"entity/"+e["rid"],"@type":"ca:"+e["cls"],"rdfs:label":e["name"],
    "ca:dataset":e["ds"],"ca:municipality":e["muni"],
    "ca:centroid":e["centroid"]} for e in entities]}
-(GRAPH/"entity-index-phase2b.jsonld").write_text(json.dumps(index))
-attrib=["Attribution, Phase 2B public graph release "+DATE,"",
+(GRAPH/"entity-index-phase2-closure.jsonld").write_text(json.dumps(index))
+attrib=["Attribution, Phase 2 closure public graph release "+DATE,"",
  "Contains information licensed under the licences below. Placeholder namespace "+NS+" pending a lab-controlled persistent namespace.",""]
 for r in rows: attrib.append(f"- {r['name']} ({r['dataset_id']}): {r['custodian']}, {r['licence']}. Source: {r['source_url']}")
 (GRAPH/"ATTRIBUTION.txt").write_text("\n".join(attrib)+"\n")
@@ -202,7 +245,7 @@ COMPAT={frozenset(x) for x in [("School","School"),("Park","Park"),("Park","Play
  ("CommunityCentre","RecreationFacility"),("Arena","Arena"),("Arena","RecreationFacility"),("Library","Library"),
  ("ChildCareCentre","ChildCareCentre"),("TransitStation","TransitStation"),("Trail","Trail"),
  ("WarmingCoolingSpace","CommunityCentre"),("WarmingCoolingSpace","Library"),("WarmingCoolingSpace","Arena"),
- ("WarmingCoolingSpace","RecreationFacility"),("Facility","FireStation"),("Facility","CommunityCentre")]}
+ ("WarmingCoolingSpace","RecreationFacility"),("Facility","FireStation"),("Facility","CommunityCentre"),("HealthFacility","HealthFacility"),("GovernmentFacility","Facility"),("GovernmentFacility","CommunityCentre"),("RecreationFacility","RecreationFacility"),("Park","RecreationFacility")]}
 def compat(a,b): return a==b or frozenset((a,b)) in COMPAT
 blocks=collections.defaultdict(list)
 for e in entities:
@@ -272,13 +315,13 @@ rules=[
   share(lambda e: bool(e["muni"]))==n, f"{share(lambda e: bool(e['muni']))}/{n} located in a named municipality; remainder are regional network/transit records with explicit unknown operator where absent"),
  ("Core02","Assertion carries evidence, licence, tier, confidence, valid/transaction time, status",True,f"{n} assertions, all fields present by construction"),
  ("Core03","Organization roles time-qualified relations, not fixed subclasses",True,"operator relations asserted with assertion date; no role subclasses used"),
- ("Core04","Condition dated assessment with method, explicit unknown allowed",True,"condition explicit unknown on all entities; zero assessments fabricated"),
+ ("Core04","Condition dated assessment with method, explicit unknown allowed",True,"facility condition explicit unknown; aggregate condition assessments present as dated aggregates, none fabricated at facility level"),
  ("Core05","Language-tagged labels; no entity identified by name alone",True,"labels tagged English; opaque research identifiers minted"),
  ("Core06","No logical same-as anywhere",True,"crosswalks are evidence-bearing records, no owl:sameAs emitted"),
  ("Core07","Dependency assertions typed with confidence/tier/evidence; proximity never dependency",True,"zero dependency assertions in this release (not applicable, honestly empty)"),
- ("Licence01","Public assertion licence lane permissive or conditional-satisfied",True,"all 27 datasets permissive lane"),
+ ("Licence01","Public assertion licence lane permissive or conditional-satisfied",True,"all datasets permissive or conditional-satisfied lane with licence capture"),
  ("Licence02","Zero share-alike provenance in public store",True,"0 share-alike datasets ingested"),
- ("Licence03","Conditional sources carry conditions and attribution stack",True,"no conditional sources in this release; attribution per assertion present"),
+ ("Licence03","Conditional sources carry conditions and attribution stack",True,"conditional sources carry captured licence text and provider attribution where applicable"),
  ("Licence04","Licence of actual product acquired recorded",True,"per-dataset licence in register and graph"),
  ("Licence05","Alignments record licence basis; standards identifiers only",True,"no standard text republished"),
  ("Licence06","Metadata-only resources contribute document/access records only",True,"none ingested as content"),

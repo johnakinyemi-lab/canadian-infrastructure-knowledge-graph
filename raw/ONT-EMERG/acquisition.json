@@ -1,0 +1,16 @@
+{
+  "dataset_id": "ONT-EMERG",
+  "name": "Emergency Management Historical Events, pilot extract (Ontario)",
+  "custodian": "Land Information Ontario",
+  "licence": "Open Government Licence - Ontario",
+  "licence_source_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+  "source_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/20",
+  "acquisition_date": "2026-12-17",
+  "record_count": 13,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 9169,
+  "sha256": "45aa69481dc84d4772053810d38b643f44c375dbf59bd509e3e53e68a5feecc5",
+  "access_tier": "public",
+  "notes": "Filtered to pilot envelope. Hazard event history, public level."
+}

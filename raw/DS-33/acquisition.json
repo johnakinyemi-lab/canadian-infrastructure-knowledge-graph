@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-33",
+  "name": "Schools (City of Guelph)",
+  "custodian": "City of Guelph",
+  "licence": "Open Government Licence, City of Guelph, version 2.0",
+  "licence_source_url": "https://explore.guelph.ca/pages/open-data-license",
+  "source_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/36",
+  "acquisition_date": "2026-12-17",
+  "record_count": 61,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 27748,
+  "sha256": "910959cb4adc5f21c4b575b96cfbdaabfc1e09bb67ebc4901d32ba7d5c0aca08",
+  "access_tier": "public",
+  "notes": "Hub item d8c23595e433452c9b191817bd797765, owner GuelphGIS_cityofguelph, source City of Guelph; primary licence text captured from hub licence page item 4430c79729cf47968ffde39ed58771d4."
+}

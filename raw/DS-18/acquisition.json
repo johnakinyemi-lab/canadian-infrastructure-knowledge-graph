@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-18",
+  "name": "Parks (City of Waterloo)",
+  "custodian": "City of Waterloo",
+  "licence": "Waterloo Open Data User Licence",
+  "licence_source_url": "https://data.waterloo.ca/pages/open-data-licence",
+  "source_url": "https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/Parks/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 310,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 604662,
+  "sha256": "044c9c29a382fddd521cf883cb309c13eb7c45fe4a1a329a7bec4e5b42f15381",
+  "access_tier": "public",
+  "notes": "Publisher confirmed OpenData_Waterloo / City of Waterloo in hub item; licenceInfo empty per item, primary licence text captured from hub licence page item 8844e3b457d2436cb1029e7470b2be8c."
+}

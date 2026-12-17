@@ -1,0 +1,16 @@
+{
+  "dataset_id": "STATCAN-COND",
+  "name": "Core Public Infrastructure condition distribution, Ontario and Canada extract (Statistics Canada table 34-10-0288)",
+  "custodian": "Statistics Canada",
+  "licence": "Open Government Licence - Canada",
+  "licence_source_url": "https://open.canada.ca/en/open-government-licence-canada",
+  "source_url": "https://www150.statcan.gc.ca/n1/tbl/csv/34100288-eng.zip",
+  "acquisition_date": "2026-12-17",
+  "record_count": 23016,
+  "format": "Comma-separated values filtered extract",
+  "file": "data.csv",
+  "bytes": 3755253,
+  "sha256": "68c9dc89a9d4567a0ec5f753352798750ce797f2f1e12ae3967e18396d36ae9e",
+  "access_tier": "public",
+  "notes": "Aggregate condition by asset type and owner type, 2024 reference year, Ontario and Canada. Not facility-level condition. Licence of actual product recorded."
+}

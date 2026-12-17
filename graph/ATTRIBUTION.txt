@@ -1,4 +1,4 @@
-Attribution, Phase 2B public graph release 2026-12-17
+Attribution, Phase 2 closure public graph release 2026-12-17
 
 Contains information licensed under the licences below. Placeholder namespace https://id.example.ca/infra/ pending a lab-controlled persistent namespace.
 
@@ -29,3 +29,24 @@ Contains information licensed under the licences below. Placeholder namespace ht
 - Pools (City of Cambridge) (CAM-POOLS): City of Cambridge, Open Government Licence, City of Cambridge, version 2.1. Source: https://maps.cambridge.ca/arcgispub03/rest/services/OpenData1/MapServer/0
 - General Transit Feed Specification static feed, bus (Grand River Transit) (DS-08a): Grand River Transit (Region of Waterloo), Region of Waterloo Open Data Licence (via Grand River Transit open data page). Source: https://webapps.regionofwaterloo.ca/api/grt-routes/api/staticfeeds/1
 - General Transit Feed Specification static feed, Ion (Grand River Transit) (DS-08b): Grand River Transit (Region of Waterloo), Region of Waterloo Open Data Licence (via Grand River Transit open data page). Source: https://webapps.regionofwaterloo.ca/api/grt-routes/api/staticfeeds/2
+- Parks (City of Waterloo) (DS-18): City of Waterloo, Waterloo Open Data User Licence. Source: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/Parks/FeatureServer/0
+- Trails and Pathways (City of Waterloo) (DS-19): City of Waterloo, Waterloo Open Data User Licence. Source: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/Trails_and_Pathways/FeatureServer/0
+- Recreation Points (City of Waterloo) (DS-20): City of Waterloo, Waterloo Open Data User Licence. Source: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/RecreationPoints/FeatureServer/0
+- Major Active Transportation Routes (City of Waterloo) (DS-21): City of Waterloo, Waterloo Open Data User Licence. Source: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/MajorActiveTransportationRoutes/FeatureServer/0
+- Playgrounds (City of Waterloo) (WAT-PLAY): City of Waterloo, Waterloo Open Data User Licence. Source: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/Playgrounds/FeatureServer/0
+- Bridges (City of Waterloo) (WAT-BRIDGE): City of Waterloo, Waterloo Open Data User Licence. Source: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/Bridges/FeatureServer/0
+- Sports Fields and Diamonds (City of Waterloo) (WAT-SPORTS): City of Waterloo, Waterloo Open Data User Licence. Source: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/SportsFieldsDiamonds/FeatureServer/0
+- Roads (City of Waterloo) (WAT-ROADS): City of Waterloo, Waterloo Open Data User Licence. Source: https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/Roads/FeatureServer/0
+- Parks (City of Guelph) (DS-28): City of Guelph, Open Government Licence, City of Guelph, version 2.0. Source: https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/5
+- City Facilities (City of Guelph) (DS-29): City of Guelph, Open Government Licence, City of Guelph, version 2.0. Source: https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/32
+- Trails (City of Guelph) (DS-30): City of Guelph, Open Government Licence, City of Guelph, version 2.0. Source: https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/21
+- Sports Fields (City of Guelph) (DS-31): City of Guelph, Open Government Licence, City of Guelph, version 2.0. Source: https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/23
+- Park Courts (City of Guelph) (DS-32): City of Guelph, Open Government Licence, City of Guelph, version 2.0. Source: https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/22
+- Schools (City of Guelph) (DS-33): City of Guelph, Open Government Licence, City of Guelph, version 2.0. Source: https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/36
+- Fire Stations (City of Guelph) (DS-34): City of Guelph, Open Government Licence, City of Guelph, version 2.0. Source: https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/4
+- EMS Locations (City of Guelph) (DS-35): City of Guelph, Open Government Licence, City of Guelph, version 2.0. Source: https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData2/FeatureServer/8
+- Open Database of Healthcare Facilities, pilot extract (Statistics Canada) (DS-41): Statistics Canada, Open Government Licence - Canada. Source: https://maps-cartes.services.geo.ca/server2_serveur2/rest/services/StatCan/OpenDatabaseHealthFacilities/MapServer/0
+- Emergency Management Historical Events, pilot extract (Ontario) (ONT-EMERG): Land Information Ontario, Open Government Licence - Ontario. Source: https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open05/MapServer/20
+- Ontario Water and Weather Monitoring Stations, pilot extract (ONT-MONITOR): Land Information Ontario, Open Government Licence - Ontario. Source: https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open08/MapServer/30
+- Directory of Federal Real Property, pilot extract (DS-44): Treasury Board of Canada Secretariat, Open Government Licence - Canada. Source: https://map-carte.tbs-sct.gc.ca/dfrp-rbif/oddo/dfrp-rbif.zip
+- Core Public Infrastructure condition distribution, Ontario and Canada extract (Statistics Canada table 34-10-0288) (STATCAN-COND): Statistics Canada, Open Government Licence - Canada. Source: https://www150.statcan.gc.ca/n1/tbl/csv/34100288-eng.zip

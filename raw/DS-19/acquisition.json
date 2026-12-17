@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-19",
+  "name": "Trails and Pathways (City of Waterloo)",
+  "custodian": "City of Waterloo",
+  "licence": "Waterloo Open Data User Licence",
+  "licence_source_url": "https://data.waterloo.ca/pages/open-data-licence",
+  "source_url": "https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/Trails_and_Pathways/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 1576,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 1462131,
+  "sha256": "1840bee510864ae51a03045d77779d5fc0febf00c6c5626aa7a04eec1ba5ef7f",
+  "access_tier": "public",
+  "notes": "Publisher confirmed OpenData_Waterloo / City of Waterloo in hub item; licenceInfo empty per item, primary licence text captured from hub licence page item 8844e3b457d2436cb1029e7470b2be8c."
+}

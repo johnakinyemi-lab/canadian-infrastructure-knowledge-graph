@@ -1,29 +1,29 @@
 question_id,verdict,evidence_and_unknowns
-CQ01,partial,"13,971 entities by municipality and class with evidence; operator known 56.7 percent, explicit unknown otherwise; Waterloo city and Guelph facility sets absent"
-CQ02,partial,"schools 347, libraries 70, recreation present with centroids for distance; health facilities absent"
-CQ03,not answerable,no government-level code list or federal/provincial/Indigenous facility datasets ingested
-CQ04,partial,"name search plus 2,482 accepted crosswalks; no former-name, French, or Indigenous label data"
-CQ05,partial,"operator/owner where published (56.7 percent); no regulator, funder, or since-when history"
-CQ06,partial,"transit and emergency services present; water, wastewater, waste organizations absent (water module not ingested)"
-CQ07,answerable,"27 datasets with custodian, licence, source, attribution in graph and register"
-CQ08,answerable,condition explicit unknown for 100 percent of entities; share computable and honest
-CQ09,partial,construction year on some Kitchener/Cambridge records; no condition or renewal-need assessments
-CQ10,not answerable,no sector condition or renewal data
-CQ11,not answerable,no hazard layers ingested
-CQ12,not answerable,Cambridge heritage snapshot returned 0 records; no hazard or document links
-CQ13,not answerable,no hazard exposure data
+CQ01,partial,"24,502 entities across Kitchener, Waterloo, Cambridge, Guelph and region; operator known 55.5 percent, explicit unknown otherwise"
+CQ02,answerable,"schools, libraries, recreation and 156 health facilities with centroids; nearest-service distance computable with cited evidence; health vintage is service version 1.0 stated"
+CQ03,partial,50 federal real property records with custodian organization; provincial and Indigenous government layers absent
+CQ04,partial,"name search plus 2,740 accepted crosswalks; no former-name, French, or Indigenous label data"
+CQ05,partial,"operator or owner where published; no regulator, funder, or since-when history"
+CQ06,partial,"transit, emergency, fire and health present; water, wastewater and waste organizations absent"
+CQ07,answerable,"48 datasets with custodian, licence, source and attribution in graph and register"
+CQ08,answerable,facility condition explicit unknown share computable; aggregate condition assessments separated from facility condition
+CQ09,partial,"construction or built year on some bridge and facility records; aggregate condition only, no facility renewal need"
+CQ10,partial,Ontario and Canada aggregate condition distribution 2024 by asset type; no pilot-municipality condition split
+CQ11,partial,"13 historical hazard events and 58 monitoring stations in pilot envelope; no floodplain polygon layer, conservation authority excluded"
+CQ12,partial,hazard events present; Cambridge heritage snapshot still empty and no heritage-hazard link
+CQ13,partial,event and station proximity computable; no hazard exposure polygons
 CQ14,not answerable,no dependency assertions; proximity is never dependency by design
 CQ15,not answerable,no network dependency or single-link analysis data
 CQ16,partial,co-location computable from centroids and crosswalks; shared-corridor semantics not modelled
-CQ17,not answerable,"single snapshot; no permits, disposals, or change feed"
-CQ18,partial,assertion model with valid/transaction time supports it; only one transaction date exists
+CQ17,not answerable,"single snapshot per dataset; no permits, disposals, or change feed"
+CQ18,partial,assertion model supports valid and transaction time; one transaction date
 CQ19,not answerable,no document or access-route records ingested
-CQ20,not answerable,plans/drawings governance layer not ingested
-CQ21,partial,crosswalks expose name/location disagreements across custodians; trust ranking not yet scored
-CQ22,answerable,"every entity assertion carries source dataset, custodian, date, licence, tier, confidence basis"
-CQ23,partial,completeness vs 45-dataset catalogue computable; authoritative frame counts not yet established
+CQ20,not answerable,plans and drawings governance layer not ingested
+CQ21,partial,crosswalks expose disagreements across custodians; trust ranking not yet scored
+CQ22,answerable,"every assertion carries source dataset, custodian, date, licence, tier and confidence basis"
+CQ23,partial,"completeness against 45-dataset catalogue improved: Waterloo 5 of 5 catalogued plus extras, Guelph 8 of 8; authoritative frame counts not established"
 CQ24,not answerable,"share-alike sidecar not built; gap unmeasured, no share-alike data ingested or merged"
-CQ25,partial,facility and transit locations present; no population denominators or neighbourhood frame
-CQ26,partial,"accessibility known for 2,963 entities (21.2 percent); unknown share explicit"
-CQ27,partial,"Ion and bus networks cross municipal boundaries in data; river, highway, waste, energy systems absent; Guelph absent"
-CQ28,not answerable,"no flood scenario, no Guelph coverage"
+CQ25,partial,facility and transit locations present across pilot; no population denominators
+CQ26,partial,"accessibility known for 2,963 entities; unknown share explicit"
+CQ27,partial,"transit, roads and trails cross boundaries; river, waste and energy systems absent"
+CQ28,partial,Guelph coverage present and hazard events present; no flood scenario polygons

@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-32",
+  "name": "Park Courts (City of Guelph)",
+  "custodian": "City of Guelph",
+  "licence": "Open Government Licence, City of Guelph, version 2.0",
+  "licence_source_url": "https://explore.guelph.ca/pages/open-data-license",
+  "source_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/22",
+  "acquisition_date": "2026-12-17",
+  "record_count": 68,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 64442,
+  "sha256": "8032779e4d8aca60210878afa2c09794205ba82a8a34879ffd710dd0a88cb329",
+  "access_tier": "public",
+  "notes": "Hub item 43d611e24d1e417cb4841de2f6a326e6, owner GuelphGIS_cityofguelph, source City of Guelph; primary licence text captured from hub licence page item 4430c79729cf47968ffde39ed58771d4."
+}

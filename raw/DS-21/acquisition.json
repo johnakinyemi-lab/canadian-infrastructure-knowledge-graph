@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-21",
+  "name": "Major Active Transportation Routes (City of Waterloo)",
+  "custodian": "City of Waterloo",
+  "licence": "Waterloo Open Data User Licence",
+  "licence_source_url": "https://data.waterloo.ca/pages/open-data-licence",
+  "source_url": "https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/MajorActiveTransportationRoutes/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 196,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 180618,
+  "sha256": "020295c58b47bdab58315362ef8f5d59c009762814b3279ba20f8f8704a5969a",
+  "access_tier": "public",
+  "notes": "Publisher confirmed OpenData_Waterloo / City of Waterloo in hub item; licenceInfo empty per item, primary licence text captured from hub licence page item 8844e3b457d2436cb1029e7470b2be8c."
+}

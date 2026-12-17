@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-28",
+  "name": "Parks (City of Guelph)",
+  "custodian": "City of Guelph",
+  "licence": "Open Government Licence, City of Guelph, version 2.0",
+  "licence_source_url": "https://explore.guelph.ca/pages/open-data-license",
+  "source_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/5",
+  "acquisition_date": "2026-12-17",
+  "record_count": 126,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 345580,
+  "sha256": "2b4a331c4da2f07bec385a9ad789e0405840717c5149e96f7ae874a81455504a",
+  "access_tier": "public",
+  "notes": "Hub item 31c79f60e5e44745b343dc7767418944, owner GuelphGIS_cityofguelph, source City of Guelph; primary licence text captured from hub licence page item 4430c79729cf47968ffde39ed58771d4."
+}

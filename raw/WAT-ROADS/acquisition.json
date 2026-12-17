@@ -1,0 +1,16 @@
+{
+  "dataset_id": "WAT-ROADS",
+  "name": "Roads (City of Waterloo)",
+  "custodian": "City of Waterloo",
+  "licence": "Waterloo Open Data User Licence",
+  "licence_source_url": "https://data.waterloo.ca/pages/open-data-licence",
+  "source_url": "https://services.arcgis.com/ZpeBVw5o1kjit7LT/arcgis/rest/services/Roads/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 3475,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 4615439,
+  "sha256": "7d3a0767af67c6b08268847ac56c3e93ffd13d32e7919c4b83bccd40dd3b2850",
+  "access_tier": "public",
+  "notes": "Publisher confirmed OpenData_Waterloo / City of Waterloo in hub item; licenceInfo empty per item, primary licence text captured from hub licence page item 8844e3b457d2436cb1029e7470b2be8c."
+}

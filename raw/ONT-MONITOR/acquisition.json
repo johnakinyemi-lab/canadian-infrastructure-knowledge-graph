@@ -1,0 +1,16 @@
+{
+  "dataset_id": "ONT-MONITOR",
+  "name": "Ontario Water and Weather Monitoring Stations, pilot extract",
+  "custodian": "Land Information Ontario",
+  "licence": "Open Government Licence - Ontario",
+  "licence_source_url": "https://www.ontario.ca/page/open-government-licence-ontario",
+  "source_url": "https://ws.lioservices.lrc.gov.on.ca/arcgis2/rest/services/LIO_OPEN_DATA/LIO_Open08/MapServer/30",
+  "acquisition_date": "2026-12-17",
+  "record_count": 58,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 29429,
+  "sha256": "53494faa81a264cbfd14c8da34e318a84051e422090ab69ab8d10111414ba7ff",
+  "access_tier": "public",
+  "notes": "Filtered to pilot envelope. Hazard observation stations."
+}

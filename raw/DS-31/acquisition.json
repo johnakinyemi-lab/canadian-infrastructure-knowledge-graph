@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-31",
+  "name": "Sports Fields (City of Guelph)",
+  "custodian": "City of Guelph",
+  "licence": "Open Government Licence, City of Guelph, version 2.0",
+  "licence_source_url": "https://explore.guelph.ca/pages/open-data-license",
+  "source_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/23",
+  "acquisition_date": "2026-12-17",
+  "record_count": 123,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 166300,
+  "sha256": "4ac3347d9ae425ce47c68845a344550432b9c731d37799dd7677e8f9da9f62eb",
+  "access_tier": "public",
+  "notes": "Hub item 9016985e1ce54c63858a8570742e1c5b, owner GuelphGIS_cityofguelph, source City of Guelph; primary licence text captured from hub licence page item 4430c79729cf47968ffde39ed58771d4."
+}

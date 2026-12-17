@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-34",
+  "name": "Fire Stations (City of Guelph)",
+  "custodian": "City of Guelph",
+  "licence": "Open Government Licence, City of Guelph, version 2.0",
+  "licence_source_url": "https://explore.guelph.ca/pages/open-data-license",
+  "source_url": "https://gismaps.guelph.ca/hosting/rest/services/OpenData/OpenData1/FeatureServer/4",
+  "acquisition_date": "2026-12-17",
+  "record_count": 19,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 14312,
+  "sha256": "98918d2a4daf06f73feccdf1d0df8870e9dac93e17621cc9de252c084f7bcaa0",
+  "access_tier": "public",
+  "notes": "Hub item dd1aa11a51c94dc3a53188e371b3c8e8, owner GuelphGIS_cityofguelph, source None; primary licence text captured from hub licence page item 4430c79729cf47968ffde39ed58771d4."
+}
