@@ -1,0 +1,4 @@
+# Restricted and share-alike material never enters this public repository
+sidecar-sharealike/
+restricted/
+*.env
