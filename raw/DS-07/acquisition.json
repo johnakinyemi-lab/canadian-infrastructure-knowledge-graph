@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-07",
+  "name": "Grand River Transit Routes",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://utility.arcgis.com/usrsvcs/servers/16e0ab66dadf4044a5be144e9d88effb/rest/services/OpenData/OpenData/MapServer/4",
+  "acquisition_date": "2026-12-17",
+  "record_count": 107,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 1611892,
+  "sha256": "320c18ceda99fe3ef1688c61b067bba04fd7b2ba2f5224f5a4a3a6bb31a4ff15",
+  "access_tier": "public",
+  "notes": "Hub item 16e0ab66dadf4044a5be144e9d88effb, owner RegionOfWaterloo"
+}

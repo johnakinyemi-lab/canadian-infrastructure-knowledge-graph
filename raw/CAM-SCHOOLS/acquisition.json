@@ -1,0 +1,16 @@
+{
+  "dataset_id": "CAM-SCHOOLS",
+  "name": "Schools (City of Cambridge)",
+  "custodian": "City of Cambridge",
+  "licence": "Open Government Licence, City of Cambridge, version 2.1",
+  "licence_source_url": "https://www.cambridge.ca/mayor-city-council-government/open-data/",
+  "source_url": "https://maps.cambridge.ca/arcgispub03/rest/services/OpenData1/MapServer/21",
+  "acquisition_date": "2026-12-17",
+  "record_count": 57,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 109455,
+  "sha256": "1881f6cf5bcb1f1d09e9049732280211a8494a994b23b9fdc306eb80042b5ac3",
+  "access_tier": "public",
+  "notes": ""
+}

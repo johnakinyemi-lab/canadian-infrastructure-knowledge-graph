@@ -1,0 +1,16 @@
+{
+  "dataset_id": "RW-CHILD",
+  "name": "Licensed Early Learning and Child Care Centres (Region of Waterloo)",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://gis.regionofwaterloo.ca/wamap/rest/services/HousingCatalogue/MapServer/7",
+  "acquisition_date": "2026-12-17",
+  "record_count": 219,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 165983,
+  "sha256": "a70888630d843e315ce6307d7f0e57fc99abe1a26d6932e560cbe77cb1053238",
+  "access_tier": "public",
+  "notes": "HousingCatalogue service layer; publisher Region of Waterloo per service copyright text ROW."
+}

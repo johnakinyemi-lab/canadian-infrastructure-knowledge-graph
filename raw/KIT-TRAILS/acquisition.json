@@ -1,0 +1,16 @@
+{
+  "dataset_id": "KIT-TRAILS",
+  "name": "Trails (City of Kitchener)",
+  "custodian": "City of Kitchener",
+  "licence": "Open Government Licence, Corporation of the City of Kitchener, version 1.0",
+  "licence_source_url": "https://www.kitchener.ca/council-and-city-administration/data-and-maps/open-data-licence/",
+  "source_url": "https://services1.arcgis.com/qAo1OsXi67t7XgmS/ArcGIS/rest/services/Trails/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 4325,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 6754768,
+  "sha256": "79bc549cde10b052343b4ceaabfe84596864e7a6e81aa730189c7c872431cf23",
+  "access_tier": "public",
+  "notes": ""
+}

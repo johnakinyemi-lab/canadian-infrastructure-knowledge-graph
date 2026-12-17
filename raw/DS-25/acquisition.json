@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-25",
+  "name": "Trails (City of Cambridge)",
+  "custodian": "City of Cambridge",
+  "licence": "Open Government Licence, City of Cambridge, version 2.1",
+  "licence_source_url": "https://www.cambridge.ca/mayor-city-council-government/open-data/",
+  "source_url": "https://maps.cambridge.ca/arcgispub03/rest/services/OpenData1/MapServer/11",
+  "acquisition_date": "2026-12-17",
+  "record_count": 1961,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 2177715,
+  "sha256": "228f5b3b9b4dc6cda0c5b72d6e3a43b4f181299d3cbc76b89e2c736f6a35f0cc",
+  "access_tier": "public",
+  "notes": ""
+}

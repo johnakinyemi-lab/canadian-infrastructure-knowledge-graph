@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-17",
+  "name": "Arenas and Outdoor Ice Rinks (City of Kitchener)",
+  "custodian": "City of Kitchener",
+  "licence": "Open Government Licence, Corporation of the City of Kitchener, version 1.0",
+  "licence_source_url": "https://www.kitchener.ca/council-and-city-administration/data-and-maps/open-data-licence/",
+  "source_url": "https://services1.arcgis.com/qAo1OsXi67t7XgmS/ArcGIS/rest/services/Arenas_and_Outdoor_Ice_Rinks/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 19,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 16943,
+  "sha256": "a19c267550a1f79686e3b59c69e0de6a269f52c46841d4a372bcc6ee28c824fb",
+  "access_tier": "public",
+  "notes": ""
+}

@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-14",
+  "name": "Emergency Services (City of Kitchener)",
+  "custodian": "City of Kitchener",
+  "licence": "Open Government Licence, Corporation of the City of Kitchener, version 1.0",
+  "licence_source_url": "https://www.kitchener.ca/council-and-city-administration/data-and-maps/open-data-licence/",
+  "source_url": "https://services1.arcgis.com/qAo1OsXi67t7XgmS/ArcGIS/rest/services/Emergency_Services/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 41,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 29797,
+  "sha256": "0c8d7b276bf2c46943f962b654dc98dbeb25c1a19842d68781bc4cfd84919d95",
+  "access_tier": "public",
+  "notes": ""
+}

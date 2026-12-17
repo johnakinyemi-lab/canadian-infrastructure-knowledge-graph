@@ -1,0 +1,16 @@
+{
+  "dataset_id": "RW-LIB",
+  "name": "Libraries (Region of Waterloo)",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://gis.regionofwaterloo.ca/wamap/rest/services/HousingCatalogue/MapServer/6",
+  "acquisition_date": "2026-12-17",
+  "record_count": 70,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 31649,
+  "sha256": "df8367562abfc673d77a35786168a6ef3bd7b45283aecfa43654edb2b44d63e3",
+  "access_tier": "public",
+  "notes": "HousingCatalogue service layer; publisher Region of Waterloo per service copyright text ROW."
+}

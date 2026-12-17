@@ -1,0 +1,16 @@
+{
+  "dataset_id": "KIT-COMM",
+  "name": "Community Centres (City of Kitchener)",
+  "custodian": "City of Kitchener",
+  "licence": "Open Government Licence, Corporation of the City of Kitchener, version 1.0",
+  "licence_source_url": "https://www.kitchener.ca/council-and-city-administration/data-and-maps/open-data-licence/",
+  "source_url": "https://services1.arcgis.com/qAo1OsXi67t7XgmS/ArcGIS/rest/services/Community_Centres/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 16,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 14904,
+  "sha256": "e7dae6c012c6323f432f751a3bab011aeb6ffc8b0fa5dc0208b4e6b53f026273",
+  "access_tier": "public",
+  "notes": ""
+}

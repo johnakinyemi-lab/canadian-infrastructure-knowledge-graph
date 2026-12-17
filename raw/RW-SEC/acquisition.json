@@ -1,0 +1,16 @@
+{
+  "dataset_id": "RW-SEC",
+  "name": "Secondary Schools (Region of Waterloo)",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://gis.regionofwaterloo.ca/wamap/rest/services/HousingCatalogue/MapServer/4",
+  "acquisition_date": "2026-12-17",
+  "record_count": 27,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 13484,
+  "sha256": "2e7e7459a42d25ed1773beca261e059e86971cc8c9fb5cec47cc1c2765ff3263",
+  "access_tier": "public",
+  "notes": "HousingCatalogue service layer; publisher Region of Waterloo per service copyright text ROW."
+}

@@ -1,0 +1,161 @@
+Dataset: Parks (City of Kitchener)
+Custodian/publisher: City of Kitchener
+Licence: Open Government Licence, Corporation of the City of Kitchener, version 1.0
+Licence source: https://www.kitchener.ca/council-and-city-administration/data-and-maps/open-data-licence/
+Captured: 2026-12-17
+Attribution: see licence text; retain custodian attribution in provenance.
+
+
+
+--- Licence page text captured at acquisition (excerpt) ---
+Open Government Licence - The Corporation of the City of Kitchener 
+ Exemptions 
+ This licence does not grant you right to use: 
+ personal information 
+ information or records not accessible under the Municipal Freedom of Information and Protection of Privacy Act 
+ third-party rights the information provider is not authorized to license 
+ the names, crests, logos, or other official symbols of the information provider 
+ information subject to other intellectual property rights, including patents, trademarks and official marks. 
+ Non-endorsement 
+ This licence does not grant you any right to use the information in a way that suggests any official status or that the information provider endorses you or your use of the information. 
+ No warranty 
+ The information is licensed "as is," and the information provider excludes all representations, warranties, obligations, and liabilities, whether express or implied, to the maximum extent permitted by law. 
+ The information provider is not liable for any errors or omissions in the Information, and will not under any circumstances be liable for any direct, indirect, special, incidental, consequential, or other loss, injury or damage caused by its use or otherwise arising in connection with this licence or the Information, even if specifically advised of the possibility of such loss, injury or damage. 
+ Governing law 
+ This licence is governed by the laws of the Province of Ontario and the applicable laws of Canada. 
+ Legal proceedings related to this licence may only be brought in the courts of Ontario. 
+ Definitions 
+ In this licence, the terms below have the following meanings: 
+ "Information" means information resources or records protected by copyright or other information or records that are offered for use under the terms of this licence. 
+ "Information provider" means the Corporation of The City of Kitchener 
+ "Personal information" has the meaning set out in section 2 of the Municipal Freedom of Information and Protection of Privacy Act 
+ "Records" has the meaning of "record" as set out in the Municipal Freedom of Information and Protection of Privacy Act 
+ "You" means the natural or legal person, or body of persons corporate or incorporate, acquiring rights under this licence 
+ Versioning 
+ This is version 1.0 of the Open Government Licence - The Corporation of the City of Kitchener. The information provider may make changes to the terms of this licence from time to time and issue a new version of the licence. Your use of the Information will be governed by the terms of the licence in force as of the date you accessed the information. 
+ Council and city administration 
+ Data and maps 
+ Toggle Menu Html.Raw(currentTopLevel.Value ("subNavigationLinkText")).ToString() : currentTopLevel.Name) 
+ Data and maps 
+ Toggle Menu Data and maps 
+Maps 
+Open data 
+Open data licence 
+ View Full Menu 
+ Toggle Menu Data and maps 
+About Kitchener 
+Awards and recognition programs 
+ Toggle Section 
+Athletic awards 
+Business Heritage Awards 
+Good Neighbour recognition program 
+Great Places Awards 
+Kitchener in Bloom 
+KYAC Youth Awards 
+Senior of the year 
+Book an appointment 
+City archives 
+City and regional services 
+City departments 
+Civic engagement 
+ Toggle Section 
+Advisory committees and boards 
+Community engagement 
+Council and committee calendar 
+Grand River Accessibility Advisory Committee 
+Leadership development 
+ Toggle Section 
+Kitchener Youth Action Council 
+Kitchener Youth Crew 
+My Ideal City 
+School tours 
+Parks Youth Engagement Committee 
+Mayor's Advisory Council for Kitchener Seniors 
+Town and Gown Committee 
+Commitment to respectful interactions 
+Council and committee meetings 
+ Toggle Section 
+Appear as a delegation 
+Corporate policies 
+Council and committee calendar 
+Closed meeting investigations 
+Current agendas and reports 
+Decision making process 
+Disclosures 
+Minutes 
+Public meetings 
+Staff reports 
+Standing committees 
+Watch a meeting 
+Election 
+ Toggle Section 
+Third party advertisers 
+Accessible voting 
+2026 election results 
+2026 Municipal Election financial statements 
+Feedback about city services 
+How to contact staff, council or the mayor 
+Joint services with Waterloo 
+Making a claim 
+Mayor and council 
+ Toggle Section 
+Mayor Berry Vrbanovic 
+ Toggle Section 
+Biography 
+Mayoral decisions 
+City council 
+ Toggle Section 
+Find your city councillor 
+Councillor Tracey Weiler 
+Councillor Bil Ioannidis 
+Councillor Christine Michaud 
+Councillor Dave Schnider 
+Councillor Debbie Chapman 
+Councillor Jason Deneault 
+Councillor Margaret Johnston 
+Councillor Paul Singh 
+Councillor Scott Davey 
+Councillor Sam Nabi 
+Role of city council 
+ Toggle Section 
+Code of conduct 
+Municipal advocacy 
+Requests and invitations 
+News & stories 
+ Toggle Section 
+Facility notices 
+Key decisions of Council 
+News 
+Public consultations 
+Staff directory 
+Transparency 
+ Toggle Section 
+Accountability and transparency 
+Freedom of information 
+ Toggle Section 
+Freedom of information requests 
+Integrity commissioner 
+Kitchener Life 
+Notice of collection: MyKitchener portal 
+Notice of collection: report a problem 
+ Contact Us 
+ City of Kitchener 200 King Street West, Kitchener, Ontario N2G 4G7 Telephone: 519-741-2345 TTY: 1-866-969-9994 Email: info@kitchener.ca 
+ Land acknowledgement 
+ The City of Kitchener is situated on the traditional territory of the Chonnonton, Anishinaabeg, and Haudenosaunee Peoples. We recognize our responsibility to act as stewards for the land and honour the original caretakers who came before us. Our community is enriched by the enduring knowledge and deep-rooted traditions of the diverse First Nations, Métis, and Inuit Peoples who live in Kitchener today.   
+ City of Kitchener 200 King Street West, Kitchener, Ontario N2G 4G7 Telephone: 519-741-2345 TTY: 1-866-969-9994 Email: info@kitchener.ca 
+ Resources 
+ Alerts Website feedback Job opportunities Life in Kitchener Website policy Privacy Accessibility 
+ Connect with Us 
+ Facebook 
+ Instagram 
+ City of Kitchener LinkedIn 
+ Twitter 
+ YouTube 
+ Engage 
+ © 2026 City of Kitchener 
+ Privacy statement 
+ Sitemap 
+ Website feedback 
+ Made with 
+ Govstack 
+ Back to top

@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-13",
+  "name": "Education Facility (City of Kitchener)",
+  "custodian": "City of Kitchener",
+  "licence": "Open Government Licence, Corporation of the City of Kitchener, version 1.0",
+  "licence_source_url": "https://www.kitchener.ca/council-and-city-administration/data-and-maps/open-data-licence/",
+  "source_url": "https://services1.arcgis.com/qAo1OsXi67t7XgmS/ArcGIS/rest/services/Education_Facility/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 98,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 90923,
+  "sha256": "c6b9449c6a25926c6b68187507cb343d1ebaf78cfeedcf986679c80c669de3bb",
+  "access_tier": "public",
+  "notes": ""
+}

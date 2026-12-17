@@ -1,0 +1,16 @@
+{
+  "dataset_id": "CAM-POOLS",
+  "name": "Pools (City of Cambridge)",
+  "custodian": "City of Cambridge",
+  "licence": "Open Government Licence, City of Cambridge, version 2.1",
+  "licence_source_url": "https://www.cambridge.ca/mayor-city-council-government/open-data/",
+  "source_url": "https://maps.cambridge.ca/arcgispub03/rest/services/OpenData1/MapServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 5,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 4060,
+  "sha256": "f14aee2d2f0b7a95a59a9a8b62ca790c9ed009dc349f6f039d1445119261316f",
+  "access_tier": "public",
+  "notes": ""
+}

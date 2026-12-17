@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-05",
+  "name": "Ion Route",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://utility.arcgis.com/usrsvcs/servers/1aea43272d854f59a4d5d710fc8e2c17/rest/services/OpenData/OpenData/MapServer/6",
+  "acquisition_date": "2026-12-17",
+  "record_count": 155,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 134282,
+  "sha256": "6c42c178f9f54759c9c90926c786e71d944a302bf231ee4f2c20c574b4cfd628",
+  "access_tier": "public",
+  "notes": "Hub item 1aea43272d854f59a4d5d710fc8e2c17, owner RegionOfWaterloo"
+}

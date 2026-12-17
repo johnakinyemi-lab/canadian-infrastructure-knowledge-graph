@@ -1,0 +1,88 @@
+Dataset: General Transit Feed Specification static feed, bus (Grand River Transit)
+Custodian/publisher: Grand River Transit (Region of Waterloo)
+Licence: Region of Waterloo Open Data Licence (via Grand River Transit open data page)
+Licence source: https://www.grt.ca/about-grt/open-data/
+Captured: 2026-12-17
+Attribution: see licence text; retain custodian attribution in provenance.
+
+
+
+--- Licence page text captured at acquisition (excerpt) ---
+Open Data Licence .  
+ Open data sources 
+ GTFS data downloads 
+ GTFS feeds, including static feed, vehicle positions, trip updates and service alerts 
+ GBFS Feed – Open Data for Shared Mobility (Bike & Scooter) 
+ GBFS Real-time feed 
+ Route and stop data 
+ GRT stop location dataset 
+ GRT route dataset 
+ ION station location dataset 
+ ION route dataset 
+ Important note 
+ The Regional Municipality of Waterloo, operator of Grand River Transit ("GRT") provides links to third party applications and sites that use GRT data for informational purposes to the general public. Applications referenced on this site are not made by GRT, and GRT does not sell, sponsor or license the apps. They are written by third parties unless otherwise noted. 
+ GRT shall not be held responsible for the content of third party websites or any issues arising from the use of third party applications. GRT neither endorses any third party products listed here nor makes any guarantees or representations as to their accuracy or reliability. Proceed with care and understand any usage charges that may apply to you. GRT reserves the right to remove/add applications listings without notice. 
+ Feedback 
+ GRT and the Region of Waterloo continue to improve the open data by providing additional features, tools and datasets. 
+ For questions, comments and suggestions about GRT's data feeds, please contact us at  grtinfo@regionofwaterloo.ca 
+ For feedback and input on the Region of Waterloo's open data tools, features, or policies, please email  opendata@regionofwaterloo.ca . 
+ About GRT 
+ Open data 
+ Toggle Menu Html.Raw(currentTopLevel.Value ("subNavigationLinkText")).ToString() : currentTopLevel.Name) 
+ Open data 
+ View Full Menu 
+ Toggle Menu Open data 
+About us 
+ Toggle Section 
+Ryder the GRT mascot 
+Advertising on GRT 
+Career opportunities 
+Contact us 
+GRT blog 
+Media and filming requests 
+News 
+Plans and projects 
+ Toggle Section 
+Active transportation projects 
+GRT business plan 
+Doon Station improvements 
+Policies 
+ Toggle Section 
+Bus bypass shoulder 
+Fare card privacy policy 
+Fare card terms and conditions 
+GRT Pay privacy policy 
+GRT Pay terms and conditions 
+Social media policy 
+Surveillance cameras 
+Wi-Fi on GRT 
+GRT Refunds, Exchanges, and Final Sale Policy 
+Public art installations 
+Ridership and performance 
+Transit customer panel 
+ Contact Us 
+ Grand River Transit 250 Strasburg Rd Kitchener, ON N2E 3M6 Phone: 519-585-7555 
+ Contact Us 
+ Grand River Transit 250 Strasburg Rd Kitchener, ON N2E 3M6 Phone: 519-585-7555 
+ Customer feedback form 
+ Resources 
+ Sitemap Accessibility Privacy Policy Alerts 
+ Connect With Us 
+ Facebook 
+ Twitter/X 
+ Instagram 
+ LinkedIn 
+ YouTube 
+ © 2026 Grand River Transit 
+ Made with 
+ Govstack 
+ Back to top 
+ I want to... 
+ Apply for the Affordable Transit Program 
+ Apply for MobilityPLUS 
+ Find PDF schedules 
+ See the schedule for my route 
+ See next departures from my stop 
+ Report an issue 
+ Find a lost item 
+ Reload a fare card online

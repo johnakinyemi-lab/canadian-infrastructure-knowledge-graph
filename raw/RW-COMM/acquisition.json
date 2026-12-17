@@ -1,0 +1,16 @@
+{
+  "dataset_id": "RW-COMM",
+  "name": "Community Centres (Region of Waterloo)",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://gis.regionofwaterloo.ca/wamap/rest/services/HousingCatalogue/MapServer/5",
+  "acquisition_date": "2026-12-17",
+  "record_count": 52,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 22460,
+  "sha256": "804be973e7f6cb6aa7174b0b9cacafba91044e68caaa303b895bb75f48f800b2",
+  "access_tier": "public",
+  "notes": "HousingCatalogue service layer; publisher Region of Waterloo per service copyright text ROW."
+}

@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-23",
+  "name": "Parks (City of Cambridge)",
+  "custodian": "City of Cambridge",
+  "licence": "Open Government Licence, City of Cambridge, version 2.1",
+  "licence_source_url": "https://www.cambridge.ca/mayor-city-council-government/open-data/",
+  "source_url": "https://maps.cambridge.ca/arcgispub03/rest/services/OpenData1/MapServer/6",
+  "acquisition_date": "2026-12-17",
+  "record_count": 243,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 755828,
+  "sha256": "29b1e71893923d9e3e7cc695a5bd4878618034649917117a7083d18c0c4bfa79",
+  "access_tier": "public",
+  "notes": ""
+}

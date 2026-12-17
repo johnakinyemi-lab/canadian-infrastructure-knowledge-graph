@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-01",
+  "name": "Warming, Cooling and Clean Air Spaces",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://utility.arcgis.com/usrsvcs/servers/01bb204a026049c1a37add247eb8fb39/rest/services/OpenData/OpenData/MapServer/36",
+  "acquisition_date": "2026-12-17",
+  "record_count": 58,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 77231,
+  "sha256": "4a803b81b7a85a0369b8ca2142e6db404f91502871d07539231f3edb124ff52a",
+  "access_tier": "public",
+  "notes": "Hub item 01bb204a026049c1a37add247eb8fb39, owner RegionOfWaterloo"
+}

@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-27",
+  "name": "Heritage Properties (City of Cambridge)",
+  "custodian": "City of Cambridge",
+  "licence": "Open Government Licence, City of Cambridge, version 2.1",
+  "licence_source_url": "https://www.cambridge.ca/mayor-city-council-government/open-data/",
+  "source_url": "https://maps.cambridge.ca/arcgispub03/rest/services/OpenData1/MapServer/5",
+  "acquisition_date": "2026-12-17",
+  "record_count": 0,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 45,
+  "sha256": "7d09e532fc380630caac6b4b1b5174a7a9f7a308f6544bcb79eefb97b1e12306",
+  "access_tier": "public",
+  "notes": ""
+}

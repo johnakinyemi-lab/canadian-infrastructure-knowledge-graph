@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-10",
+  "name": "Parks (City of Kitchener)",
+  "custodian": "City of Kitchener",
+  "licence": "Open Government Licence, Corporation of the City of Kitchener, version 1.0",
+  "licence_source_url": "https://www.kitchener.ca/council-and-city-administration/data-and-maps/open-data-licence/",
+  "source_url": "https://services1.arcgis.com/qAo1OsXi67t7XgmS/ArcGIS/rest/services/Parks/FeatureServer/0",
+  "acquisition_date": "2026-12-17",
+  "record_count": 541,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 1988821,
+  "sha256": "c34703814b578bb6e0b905e6e3202348cdefdf76dee69d057253b1283635924c",
+  "access_tier": "public",
+  "notes": ""
+}

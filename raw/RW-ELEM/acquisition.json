@@ -1,0 +1,16 @@
+{
+  "dataset_id": "RW-ELEM",
+  "name": "Elementary Schools (Region of Waterloo)",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://gis.regionofwaterloo.ca/wamap/rest/services/HousingCatalogue/MapServer/3",
+  "acquisition_date": "2026-12-17",
+  "record_count": 165,
+  "format": "GeoJSON (geographic JavaScript Object Notation)",
+  "file": "data.geojson",
+  "bytes": 85699,
+  "sha256": "f82bfb5ccc3909062768aead269169bd12e6b2fe76b02e37e8c308e481b833bf",
+  "access_tier": "public",
+  "notes": "HousingCatalogue service layer; publisher Region of Waterloo per service copyright text ROW."
+}

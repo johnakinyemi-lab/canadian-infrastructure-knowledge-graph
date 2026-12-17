@@ -1,0 +1,156 @@
+Dataset: Parks (City of Cambridge)
+Custodian/publisher: City of Cambridge
+Licence: Open Government Licence, City of Cambridge, version 2.1
+Licence source: https://www.cambridge.ca/mayor-city-council-government/open-data/
+Captured: 2026-12-17
+Attribution: see licence text; retain custodian attribution in provenance.
+
+
+
+--- Licence page text captured at acquisition (excerpt) ---
+Open Data License Version 2.1
+ Introduction 
+ This license is based on version 2.0 of the Open Government License – Canada, which was  developed through public consultation. The only substantive changes in this license are to  replace direct references to the Government of Canada with the City of Cambridge, replace a  reference to the Federal Privacy Act with a reference to the Ontario Municipal Freedom of  Information and Protection of Privacy Act, and remove a reference to the Federal Court of  Canada. 
+ Using Information under this license: 
+ Use of any Information indicates your acceptance of the terms below. 
+ The Information Provider grants you a worldwide, royalty-free, perpetual, non-exclusive license to use the Information including for commercial purposes subject to the terms below. You are  free to:  
+ Copy, modify, publish, translate, adapt, distribute or otherwise use the Information in any  medium, mode or format for any lawful purpose.  
+ You must, where you do any of the above: 
+ Acknowledge the source of the Information by including any attribution statement specified by  the Information Provider(s) and, where possible, provide a link to this license. 
+ If the Information Provider does not provide a specific attribution statement, or if you are using  Information from several information providers and multiple attributions are not practical for  your product or application, you must use the following attribution statement: 
+ Contains information licensed under the Open Government License – City of Cambridge. 
+ The terms of this license are important, and if you fail to comply with any of them, the rights  granted you under this license, or any similar license granted by the Information Provider, will  end automatically. 
+ Exemptions  
+ This license does not grant you any right to use: 
+ Personal Information; as defined in the Municipal Freedom of Information and Protection of Privacy Act (Ontario) or, Personal Health Information Protection Act (Ontario) contained in the Data; 
+ Any information or records which are not accessible under the Municipal Freedom of Information and Protection of Privacy Act (Ontario) or Personal Health Information Protection Act (Ontario); 
+ Third party rights the Information Provider is not authorized to license; 
+ The names, crests, logos, or other official symbols of the Information Provider; and 
+ Information subject to other intellectual property rights, including patents, trademarks and official marks. 
+ Non-Endorsement 
+ This license does not grant you any right to use the Information in a way that suggests any  official status or that the Information Provider endorses you or your use of Information. 
+ No Warranty 
+ The Information is licensed “as is”, and the Information Provider excludes all representations, warranties, obligations and liabilities, whether express or implied, to the maximum extent permitted by law. 
+ The Information Provider is not liable for any errors or omissions in the Information, and will not under any circumstances be liable for any direct, indirect, special, incidental, consequential, or other loss, injury or damage caused by its use or otherwise arising in connection with this license or the Information, even if specifically advised of the possibility of such loss, injury or damage. 
+ Governing Law 
+ This license is governed by the laws of the Province of Ontario and the applicable laws of  Canada.  Legal proceedings related to this license may only be brought in the courts of Ontario.  
+ Definitions 
+ In this license, the terms below have the following meanings: 
+ “Information” means information resources protected by copyright or other information that is offered for use under the terms of this license. 
+ “Information Provider” means City of Cambridge. 
+ “Personal Information” means “personal information” as defined in section 2(1) of the Ontario Municipal Freedom of Information and Protection of Privacy Act. 
+ “Records” means “Records” as defined in subsection 2(1) of the Ontario Municipal Freedom of Information and Protection of Privacy Act. 
+ “You” means the natural or legal person, or body of persons corporate or incorporate, acquiring rights under this license. 
+ Versioning 
+ This is version 2.1 of the Open Government License – City of Cambridge. The Information Provider may make changes to the terms of this license from time to time and issue a new version of the license. Your use of the Information will be governed by the terms of the license in force as of the date you accessed the information.  
+ Mayor, City Council & Government 
+ Open Data 
+ Toggle Menu Html.Raw(currentTopLevel.Value ("subNavigationLinkText")).ToString() : currentTopLevel.Name) 
+ Open Data 
+ View Full Menu 
+ Toggle Menu Open Data 
+About Cambridge 
+Access & Privacy 
+Accessible Content 
+Accounting & Budget 
+ Toggle Section 
+Annual Financial Statement Reports 
+Asset Management 
+2027 City Budget 
+Council Expenditures 
+Payments 
+Association of Municipalities of Ontario 
+Boards & Committees 
+ Toggle Section 
+Boards 
+Committees 
+City Calendar 
+Careers 
+ Toggle Section 
+Current Opportunities 
+Benefits and Employee Experience 
+Working in Cambridge 
+Common Questions about the Hiring Process 
+Join the Beneva Recreation Complex Team 
+Volunteering 
+Employee Code of Conduct 
+Employment Equity Policy 
+Vision, Mission & Values 
+Public Conduct Policy 
+Staff Code of Conduct 
+Commissioner of Oaths 
+Contact Us 
+ Toggle Section 
+SocialMedia 
+Days of Significance 
+Elections 
+ Toggle Section 
+In-Person Voting 
+Voting in the Municipal Election 
+Online Voting 
+FAQ - Ballot Marking 
+Elector FAQ 
+Becoming a Third-Party Advertisers 
+Campaign and Advertising Financial Guidelines 
+Election Financial Filings 
+Election Governance & Resources 
+ Toggle Section 
+2026 Municipal Election Accessibility Plan 
+Nominations & Candidate Profiles 
+Results & Past Elections 
+Running as a Candidate & Campaigning 
+What is a Municipal Election? 
+Work & Participation Opportunities 
+Flags & Lightings 
+Government 
+Have Your Say (engage Cambridge) 
+Maps & Digital Twin 
+Mayor & Council 
+ Toggle Section 
+Agenda & Minutes 
+City Council Members 
+ Toggle Section 
+Council History 
+Council & Committee Meetings 
+Council Information Packages 
+Council Training: 2026–2030 Term of Council 
+City Calendar 
+First 100 Steps 
+Speaking at a Council Meeting 
+Strong Mayor Legislation 
+Which Ward Am I In? 
+New to Canada 
+News 
+Office of The City Manager 
+ Toggle Section 
+General Managers 
+Plans, Reports & Studies 
+ Toggle Section 
+Affordable Housing Plan 
+Business Plan 
+Galt Height Guideline Study 
+Public Salary Disclosure 
+Year In Review 
+Public Notice Information 
+Report a Claim 
+Strategic Plan 
+Ontario Ombudsman 
+ Contact Us 
+ City of Cambridge 50 Dickson Street PO Box 669 Cambridge, ON, N1R 5W8 Phone: (519) 623-1340 servicecambridge@cambridge.ca   
+ Resources 
+ Accessibility Access & Privacy Sitemap Staff Resources Terms of Use Social Media Guidelines 
+ Connect With Us 
+ Facebook 
+ Instagram 
+ Linkedin 
+ YouTube 
+ Bluesky 
+ © 2026 City of Cambridge 
+ Accessibility 
+ Access & Privacy 
+ Contact Us 
+ Sitemap 
+ Terms of Use 
+ Made with 
+ Govstack 
+ Back to top

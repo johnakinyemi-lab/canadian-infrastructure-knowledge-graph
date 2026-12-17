@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-04",
+  "name": "Ion Station Locations",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://utility.arcgis.com/usrsvcs/servers/f063d1fb147847f796ce8c024e117419/rest/services/OpenData/OpenData/MapServer/5",
+  "acquisition_date": "2026-12-17",
+  "record_count": 35,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 15011,
+  "sha256": "031c19d6f3ced72c8da973f742b453bdd275d42af12f70927bf1b40df3ebee66",
+  "access_tier": "public",
+  "notes": "Hub item f063d1fb147847f796ce8c024e117419, owner RegionOfWaterloo"
+}

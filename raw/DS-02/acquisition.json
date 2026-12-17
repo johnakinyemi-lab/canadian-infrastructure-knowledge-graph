@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-02",
+  "name": "Child Care Centres",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://utility.arcgis.com/usrsvcs/servers/fad117ba47bb47b68a916f95fac7cd2f/rest/services/OpenData/OpenData/MapServer/22",
+  "acquisition_date": "2026-12-17",
+  "record_count": 289,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 129547,
+  "sha256": "951a00d8ac4a9f89ba5b6ce644d146ffa2842b5d246c8d24c1c5699b30a13725",
+  "access_tier": "public",
+  "notes": "Hub item fad117ba47bb47b68a916f95fac7cd2f, owner RegionOfWaterloo"
+}

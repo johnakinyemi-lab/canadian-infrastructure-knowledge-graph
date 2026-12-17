@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-08a",
+  "name": "General Transit Feed Specification static feed, bus (Grand River Transit)",
+  "custodian": "Grand River Transit (Region of Waterloo)",
+  "licence": "Region of Waterloo Open Data Licence (via Grand River Transit open data page)",
+  "licence_source_url": "https://www.grt.ca/about-grt/open-data/",
+  "source_url": "https://webapps.regionofwaterloo.ca/api/grt-routes/api/staticfeeds/1",
+  "acquisition_date": "2026-12-17",
+  "record_count": 2306,
+  "format": "General Transit Feed Specification zip archive",
+  "file": "gtfs.zip",
+  "bytes": 5932474,
+  "sha256": "f60de504944d160d14b972dbdc8d7b1dcdf81621cb88dd1dd4f2341841a1d2a0",
+  "access_tier": "public",
+  "notes": "Feed files: stop_times.txt, stops.txt, trips.txt, agency.txt, calendar_dates.txt, fare_attributes.txt, routes.txt, shapes.txt. Record count is stops.txt rows."
+}

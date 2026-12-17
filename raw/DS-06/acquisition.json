@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-06",
+  "name": "Grand River Transit Stops",
+  "custodian": "Region of Waterloo",
+  "licence": "Region of Waterloo Open Data Licence version 2.0",
+  "licence_source_url": "https://www.regionofwaterloo.ca/government-and-council/transparency-and-accountability/open-data/",
+  "source_url": "https://utility.arcgis.com/usrsvcs/servers/52c4134809a94f85b31a2e9553de1358/rest/services/OpenData/OpenData/MapServer/3",
+  "acquisition_date": "2026-12-17",
+  "record_count": 2601,
+  "format": "GeoJSON",
+  "file": "data.geojson",
+  "bytes": 1320152,
+  "sha256": "2771b2cebf5379590f6f7ec0d8bd0c0c1c64bde01f49ee7afa9eca22a7f0b7dc",
+  "access_tier": "public",
+  "notes": "Hub item 52c4134809a94f85b31a2e9553de1358, owner RegionOfWaterloo"
+}

@@ -1,0 +1,16 @@
+{
+  "dataset_id": "DS-08b",
+  "name": "General Transit Feed Specification static feed, Ion (Grand River Transit)",
+  "custodian": "Grand River Transit (Region of Waterloo)",
+  "licence": "Region of Waterloo Open Data Licence (via Grand River Transit open data page)",
+  "licence_source_url": "https://www.grt.ca/about-grt/open-data/",
+  "source_url": "https://webapps.regionofwaterloo.ca/api/grt-routes/api/staticfeeds/2",
+  "acquisition_date": "2026-12-17",
+  "record_count": 32,
+  "format": "General Transit Feed Specification zip archive",
+  "file": "gtfs.zip",
+  "bytes": 87117,
+  "sha256": "9f872bb7bc6ca99029e6426a50e5a2167a96522f13ad97b92a8177b04a84b34c",
+  "access_tier": "public",
+  "notes": "Feed files: agency.txt, calendar_dates.txt, routes.txt, shapes.txt, stops.txt, stop_times.txt, trips.txt. Record count is stops.txt rows."
+}
