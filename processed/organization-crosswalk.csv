@@ -1,0 +1,179 @@
+recorded_org_id,recorded_label,entity_count,canonical_organization,operator_type,mapping_type,rationale,confidence,status
+O0064,KITCHENER,4377,City of Kitchener,,variant label,Uppercase city name in Kitchener custodian records; City of Kitchener label also present,high,mapped
+O0166,Waterloo,2798,City of Waterloo,,variant label,"City name as operator in Waterloo records; not the university or region, which have distinct labels",high,mapped
+O0008,CAMBRIDGE,1804,City of Cambridge,,variant label,Uppercase city name,high,mapped
+O0028,City of Waterloo Property,1087,City of Waterloo,,variant label,Municipal property function of the City of Waterloo recorded as operator,high,mapped
+O0027,City of Waterloo,437,City of Waterloo,,exact label retained,Canonical form,high,mapped
+O0121,REGION,359,Region of Waterloo,,variant label,Regional records in Waterloo Region datasets,high,mapped
+O0126,Region of Waterloo,328,Region of Waterloo,,exact label retained,Canonical form,high,mapped
+O0115,Private,276,,private,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0011,CITY OF GUELPH,177,City of Guelph,,variant label,Uppercase variant,high,mapped
+O0116,Province of Ontario,144,Province of Ontario,,exact label retained,Canonical form,high,mapped
+O0055,HYDRO,126,,,unresolved,"Specific electricity utility not named; hydro corridor records could belong to more than one utility or the city. Left unresolved, never guessed.",unresolved,unresolved
+O0118,Public,123,,public,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0053,GRCA,119,Grand River Conservation Authority,,acronym expansion,Conservation authority for the Grand River watershed,high,mapped
+O0165,WRDSB,87,Waterloo Region District School Board,,acronym expansion,Public school board for Waterloo Region,high,mapped
+O0012,CITY OF WATERLOO,79,City of Waterloo,,variant label,Uppercase variant,high,mapped
+O0130,SCHOOL BOARD,79,,school board,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0105,PRIVATE,77,,private,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0164,WCDSB,71,Waterloo Catholic District School Board,,acronym expansion,Catholic school board for Waterloo Region; full form also present with operating-as suffix,high,mapped
+O0103,Ontario,63,Province of Ontario,,variant label,Province name as operator,high,mapped
+O0107,PROVINCE,63,Province of Ontario,,variant label,Provincial records in Ontario datasets,high,mapped
+O0110,PUBLIC SCHOOL BOARD,58,,public school board,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0160,UW,54,University of Waterloo,,acronym expansion,Campus road records in Waterloo labelled UW CAMPUS LANE and RING RD,high,mapped
+O0020,Catholic,53,,Catholic,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0026,City of Kitchener,44,City of Kitchener,,exact label retained,Canonical form,high,mapped
+O0176,YMCA of Three Rivers,44,YMCA of Three Rivers,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0049,Federal Provincial Cost Share Agreement for Hydrometric Monitoring,40,Federal-Provincial Cost Share Agreement for Hydrometric Monitoring,,exact label retained,Monitoring agreement as recorded operator,high,mapped
+O0157,UGDSB,38,Upper Grand District School Board,,acronym expansion,Public school board covering Guelph and Wellington,high,mapped
+O0159,UNKNOWN,36,,unknown,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0111,PUBLIC SCHOOLBOARD,31,,public school board,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0163,WATERLOO,28,City of Waterloo,,variant label,Uppercase variant,high,mapped
+O0009,CATHOLIC SCHOOLBOARD,25,,Catholic school board,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0161,University of Waterloo,24,University of Waterloo,,exact label retained,Canonical form,high,mapped
+O0131,SEPARATE SCHOOL BOARD,23,,separate school board,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0122,REGION OF WATERLOO,20,Region of Waterloo,,variant label,Uppercase variant,high,mapped
+O0024,City of Cambridge,17,City of Cambridge,,exact label retained,Canonical form,high,mapped
+O0096,NORTH DUMFRIES,17,Township of North Dumfries,,variant label,Township name as operator,high,mapped
+O0120,Public Services and Procurement Canada,14,Public Services and Procurement Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0172,Wellington County Library,14,Wellington County Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0104,Oxford County Library,13,Oxford County Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0019,Canada Post,12,Canada Post,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0073,Kitchener Public Library,11,Kitchener Public Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0106,PRIVATE SCHOOL,11,,private school,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0119,Public Health Agency of Canada,11,Public Health Agency of Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0124,Region Of Waterloo Library,11,Region of Waterloo Library,,variant label,Case-normalized regional library system,high,mapped
+O0128,RisingOaks Early Learning Ontario,10,RisingOaks Early Learning Ontario,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0177,YWCA of Cambridge,9,YWCA of Cambridge,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0089,Ministry of Natural Resources  Snow Surveys,8,Ontario Ministry of Natural Resources snow survey network,,variant label,"Monitoring programme label, spacing normalized",medium,mapped
+O0085,MINISTRY OF HEALTH,7,Ontario Ministry of Health,,variant label,Provincial health records; Ontario context,medium,mapped
+O0097,National Defence,7,Department of National Defence,,variant label,Federal department recorded by short name,medium,mapped
+O0170,Waterloo Public Library,7,Waterloo Public Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0025,City of Guelph,6,City of Guelph,,exact label retained,Canonical form,high,mapped
+O0035,Creative Beginnings Early Learning & Care,6,Creative Beginnings Early Learning & Care,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0056,Hamilton Public Library,6,Hamilton Public Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0061,Jacob Hespeler Child Care Centre,6,Jacob Hespeler Child Care Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0145,The Conestoga College Institute of Technology and Advanced Learning,6,Conestoga College,,variant label,Legal name shortened to preferred name,high,mapped
+O0174,Wilmot,6,Township of Wilmot,,variant label,Township name as operator,high,mapped
+O0032,County Of Brant Public Library,5,County Of Brant Public Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0034,County of Wellington,5,County of Wellington,,exact label retained,Canonical form,high,mapped
+O0109,PUBLIC POST-SECONDARY,5,,public post-secondary,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0178,YWCA of KW,5,YWCA of KW,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0016,Cambridge Libraries,4,Cambridge Libraries,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0046,FEDERAL GOVERNMENT,4,,federal government,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0051,French Catholic,4,,French Catholic,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0088,Meterological Service of Canada Monitoring Network,4,Meteorological Service of Canada Monitoring Network,,variant label,"Spelling corrected, recorded label preserved as evidence",high,mapped
+O0091,Ministry of Transportation Road Weather Information System,4,Ministry of Transportation Road Weather Information System,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0098,National Research Council Canada,4,National Research Council Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0108,PROVINCE OF ONTARIO,4,Province of Ontario,,variant label,Uppercase variant,high,mapped
+O0169,Waterloo Infant Toddler Day Care Association,4,Waterloo Infant Toddler Day Care Association,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0006,BrightPath Kids Corp.,3,BrightPath Kids Corp.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0044,Emmanuel at Brighton Child Care Centre,3,Emmanuel at Brighton Child Care Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0072,Kitchener,3,City of Kitchener,,variant label,City name as operator,high,mapped
+O0101,North Perth Public Library,3,North Perth Public Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0112,Parks Canada Agency,3,Parks Canada,,variant label,Federal agency preferred name,high,mapped
+O0114,Pluto Daycare/ 706785 Ontario Inc.,3,Pluto Daycare/ 706785 Ontario Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0132,Silver Lake Mennonite Camp,3,Silver Lake Mennonite Camp,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0143,Test Head Office - Do Not Use,3,,,unresolved,"Test record label in source data; not an operator. Flagged for custodian data quality, left unresolved.",unresolved,unresolved
+O0010,CDESCRW,2,,,unresolved,French Catholic school board acronym in Cambridge school records; exact legal expansion not verified from source. Left unresolved.,unresolved,unresolved
+O0018,Canada Mortgage and Housing Corporation,2,Canada Mortgage and Housing Corporation,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0033,County of Brant,2,County of Brant,,exact label retained,Canonical form,high,mapped
+O0041,Elite Daycare / 2491061 Ontario Limited,2,Elite Daycare / 2491061 Ontario Limited,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0052,French Public,2,,French public,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0063,Jumping Jacks Child Care Inc.,2,Jumping Jacks Child Care Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0065,KITCHENER/GRCA,2,,,unresolved,Joint operator label; split of responsibility not evidenced. Kept unresolved joint.,unresolved,unresolved
+O0068,KITCHENER/REGION,2,,,unresolved,Joint operator label; split not evidenced. Kept unresolved joint.,unresolved,unresolved
+O0069,KMB Child Care Centre,2,KMB Child Care Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0076,Le Petit Soleil Inc. o/a Brason Academy Montessori School,2,Le Petit Soleil Inc. o/a Brason Academy Montessori School,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0102,OTHER,2,,other,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0117,"Province of Ontario, Public Health Agency of Canada",2,Province of Ontario and Public Health Agency of Canada,,joint label,"Two operators recorded in one field; kept joint, not split without evidence",medium,mapped
+O0127,Region of Waterloo Camps,2,Region of Waterloo,,variant label,Regional programme recorded as operator,medium,mapped
+O0152,Township of Wilmot,2,Township of Wilmot,,exact label retained,Canonical form,high,mapped
+O0153,Township of Woolwich,2,Township of Woolwich,,exact label retained,Canonical form,high,mapped
+O0158,UNIVERSITY,2,,university,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0001,Agriculture and Agri-Food Canada,1,Agriculture and Agri-Food Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0002,Angelic Treasures Christian Daycare,1,Angelic Treasures Christian Daycare,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0003,Anishnabeg Outreach Employment and Training Inc.,1,Anishnabeg Outreach Employment and Training Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0004,Ashbury Heights Academy,1,Ashbury Heights Academy,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0005,Bright Starts Co-operative Early Learning Centre,1,Bright Starts Co-operative Early Learning Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0007,Business Development Bank of Canada,1,Business Development Bank of Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0013,COLLEGE,1,,college,category reclassification,"Category value recorded in operator field, not an organization; operator becomes explicit unknown",high,category
+O0014,CONSEIL SCOLAIRE VIAMONDE,1,Conseil scolaire Viamonde,,variant label,Case-normalized French public school board name,high,mapped
+O0015,CSV,1,,,unresolved,French school board acronym in Guelph school records; exact legal expansion not verified from source. Left unresolved.,unresolved,unresolved
+O0017,Cambridge Vineyard/The Oaks Early Learning Child Care,1,Cambridge Vineyard/The Oaks Early Learning Child Care,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0021,Centre éducatif Les p'tites sauterelles,1,Centre éducatif Les p'tites sauterelles,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0022,Centre éducatif Village d'Élisabeth,1,Centre éducatif Village d'Élisabeth,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0023,Child Care Plus / 1668345 Ontario Inc.,1,Child Care Plus / 1668345 Ontario Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0029,Community Healthcaring KW,1,Community Healthcaring KW,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0030,Coronation Early Learning Childcare,1,Coronation Early Learning Childcare,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0031,Correctional Service of Canada,1,Correctional Service of Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0036,Doodle Bugz Early Learning,1,Doodle Bugz Early Learning,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0037,Doodle Bugz Southwest,1,Doodle Bugz Southwest,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0038,EDUKIDS Child Care Centres (Cambridge) Ltd.,1,EDUKIDS Child Care Centres (Cambridge) Ltd.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0039,EYES Canada Childcare Centre,1,EYES Canada Childcare Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0040,Early Learners' Montessori School - Cambridge,1,Early Learners' Montessori School - Cambridge,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0042,Elmira Community Nursery School,1,Elmira Community Nursery School,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0043,Emmanuel United Church,1,Emmanuel United Church,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0045,Export Development Canada,1,Export Development Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0047,FPB,1,,,unresolved,School board acronym in Guelph school records; expansion not verified. Left unresolved.,unresolved,unresolved
+O0048,Farm Credit Canada,1,Farm Credit Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0050,Federal Provincial Cost Share Agreement for Hydrometric Monitoring-disconti,1,Federal-Provincial Cost Share Agreement for Hydrometric Monitoring,,variant label,"Truncated label, discontinued suffix",high,mapped
+O0057,Happy Explorers Learning Academy,1,Happy Explorers Learning Academy,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0058,Healing of the Seven Generations,1,Healing of the Seven Generations,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0059,Inspiring Minds Early Learning Centre,1,Inspiring Minds Early Learning Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0060,Islamic Centre of Cambridge,1,Islamic Centre of Cambridge,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0062,Jumping Jacks Child Care II Inc.,1,Jumping Jacks Child Care II Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0066,KITCHENER/HYDRO,1,,,unresolved,Joint city and utility label; utility unnamed. Kept unresolved joint.,unresolved,unresolved
+O0067,KITCHENER/PRIVATE,1,,,unresolved,Joint city and private label; split not evidenced. Kept unresolved joint.,unresolved,unresolved
+O0070,Kids & Company Ltd.,1,Kids & Company Ltd.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0071,Kinderwood Kitchener,1,Kinderwood Kitchener,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0074,La Garderie des Lutins de Kitchener,1,La Garderie des Lutins de Kitchener,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0077,Les Coccinelles,1,Les Coccinelles,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0078,Little Champs Academy of Learning & Montessori School Inc.,1,Little Champs Academy of Learning & Montessori School Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0079,Little Explorer Montessori,1,Little Explorer Montessori,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0080,Little Oaks Child Care Centre & Montessori,1,Little Oaks Child Care Centre & Montessori,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0081,Little Scholars Child Care - Bishop,1,Little Scholars Child Care - Bishop,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0082,Little Scholars Child Care - Saginaw,1,Little Scholars Child Care - Saginaw,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0083,Lullaboo Cambridge,1,Lullaboo Cambridge,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0084,MAC Maple Grove Preschool and Childcare Centre,1,MAC Maple Grove Preschool and Childcare Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0086,Marvelous Minds Early Learning Centre,1,Marvelous Minds Early Learning Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0087,Messiah Lakeshore Co-operative Nursery Inc.,1,Messiah Lakeshore Co-operative Nursery Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0090,Ministry of Natural Resources Snow Network for Ontario Wildlife,1,Ontario Ministry of Natural Resources snow survey network,,variant label,Same provincial snow monitoring programme family,medium,mapped
+O0092,Montessori Academy Learning Centre of Cambridge,1,Montessori Academy Learning Centre of Cambridge,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0093,Moppet Parent Participating Preschool of Kitchener,1,Moppet Parent Participating Preschool of Kitchener,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0094,Morningside Montessori School Inc,1,Morningside Montessori School Inc,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0095,Mount Zion Evangelical o/a Open Sesame,1,Mount Zion Evangelical o/a Open Sesame,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0099,New Hamburg Area Co-operative Pre-School Inc.,1,New Hamburg Area Co-operative Pre-School Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0100,North Dumfries Pre-School Co-operative Inc.,1,North Dumfries Pre-School Co-operative Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0113,Perth East Public Library,1,Perth East Public Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0123,REGION/HYDRO,1,,,unresolved,Joint region and utility label; utility unnamed. Kept unresolved joint.,unresolved,unresolved
+O0125,Region of Peel,1,Region of Peel,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0129,Royal Canadian Mounted Police,1,Royal Canadian Mounted Police,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0133,SimplySmart Child Care - Breslau,1,SimplySmart Child Care - Breslau,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0134,Smart Whale Enterprises o/a Willowbrae Cambridge,1,Smart Whale Enterprises o/a Willowbrae Cambridge,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0135,St. Jacobs Day Care Inc.,1,St. Jacobs Day Care Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0136,St. John's Christian Child-Care Centre,1,St. John's Christian Child-Care Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0137,St. Mary'S Public Library,1,St. Mary'S Public Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0139,Stratford Public Library,1,Stratford Public Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0140,Sunny Day Care / 1266347 Ontario Inc.,1,Sunny Day Care / 1266347 Ontario Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0141,TOWNSHIP OF WILMOT,1,Township of Wilmot,,variant label,Uppercase variant,high,mapped
+O0142,Tender Loving Daycare Cambridge,1,Tender Loving Daycare Cambridge,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0144,The Butterfly Learning Centre,1,The Butterfly Learning Centre,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0146,The Montessori School of Cambridge,1,The Montessori School of Cambridge,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0147,The Salvation Army,1,The Salvation Army,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0148,Tiny Hoppers Sportsworld,1,Tiny Hoppers Sportsworld,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0149,Township of North Dumfries,1,Township of North Dumfries,,exact label retained,Canonical form,high,mapped
+O0150,Township of Puslinch,1,Township of Puslinch,,exact label retained,Canonical form,high,mapped
+O0151,Township of Wellesley,1,Township of Wellesley,,exact label retained,Canonical form,high,mapped
+O0154,Transport Canada,1,Transport Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0156,Trillium Bilingual Montessori School / 2377679 Ontario Corporation,1,Trillium Bilingual Montessori School / 2377679 Ontario Corporation,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0162,Victoria Day Care Inc.,1,Victoria Day Care Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0167,Waterloo Catholic District School Board o/a Spots for Tots,1,Waterloo Catholic District School Board,,variant label,Operating-as programme suffix removed for canonical organization,high,mapped
+O0168,Waterloo Co-operative Preschool,1,Waterloo Co-operative Preschool,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0171,Wellesley and District Co-operative Preschool Inc.,1,Wellesley and District Co-operative Preschool Inc.,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0173,West Perth Public Library,1,West Perth Public Library,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0175,Women of Dignity International,1,Women of Dignity International,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0054,Grand River Transit (Region of Waterloo),0,Grand River Transit (Region of Waterloo),,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0075,Land Information Ontario,0,Land Information Ontario,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0138,Statistics Canada,0,Statistics Canada,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped
+O0155,Treasury Board of Canada Secretariat,0,Treasury Board of Canada Secretariat,,exact label retained,Recorded name retained as canonical; no variant evidence,high,mapped

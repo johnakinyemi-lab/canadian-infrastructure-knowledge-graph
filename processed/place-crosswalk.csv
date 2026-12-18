@@ -1,0 +1,67 @@
+recorded_place_id,recorded_label,entity_count,canonical_place,place_type,part_of,rationale,confidence
+P0030,Kitchener,7208,Kitchener,municipality,Region of Waterloo,City in Waterloo Region,high
+P0057,Waterloo,6769,Waterloo,municipality,Region of Waterloo,City in Waterloo Region,high
+P0013,Cambridge,3250,Cambridge,municipality,Region of Waterloo,City in Waterloo Region,high
+P0025,Guelph,2586,Guelph,municipality,,Single-tier city; Wellington County interfaces recorded separately,high
+P0050,Region of Waterloo,2550,Region of Waterloo,region,Ontario,Upper-tier regional municipality; regional service scope,high
+P0014,Canada,822,Canada,country,,Aggregate national condition assessments,high
+P0043,Ontario,822,Ontario,province,Canada,Aggregate provincial condition assessments,high
+P0065,Woolwich,89,Woolwich,township,Region of Waterloo,Township in Waterloo Region,high
+P0064,Wilmot,74,Wilmot,township,Region of Waterloo,Township in Waterloo Region,high
+P0048,Pilot area,58,Pilot area,pilot scope,,Study geography scope for hazard and monitoring records,high
+P0019,Elmira,21,Elmira,community,Woolwich,Community in Woolwich Township,high
+P0032,Kitchener/Waterloo,21,Kitchener/Waterloo,joint label,Region of Waterloo,Joint source label across the two cities,high
+P0060,Wellesley,20,Wellesley,township,Region of Waterloo,Township in Waterloo Region,high
+P0061,Wellington,14,County of Wellington,county,Ontario,County containing townships around Guelph,high
+P0044,Oxford,13,Oxford County,county,Ontario,"Adjacent county spillover, out of pilot extent, retained and flagged",high
+P0004,Ayr,12,Ayr,community,North Dumfries,Community in North Dumfries Township,high
+P0031,Kitchener/Cambridge,12,Kitchener/Cambridge,joint label,Region of Waterloo,Joint source label,high
+P0008,Brant,10,County of Brant,county,Ontario,Adjacent county spillover,high
+P0023,GUELPH,10,Guelph,municipality,,Uppercase variant,high
+P0041,New Hamburg,10,New Hamburg,community,Wilmot,Community in Wilmot Township,high
+P0010,Breslau,9,Breslau,community,Woolwich,Community in Woolwich Township,high
+P0042,North Dumfries,9,North Dumfries,township,Region of Waterloo,Township in Waterloo Region,high
+P0005,Baden,8,Baden,community,Wilmot,Community in Wilmot Township,high
+P0009,Brantford,8,Brantford,municipality,Ontario,Adjacent city spillover,high
+P0047,Perth,7,Perth County,county,Ontario,Adjacent county spillover,high
+P0028,Hamilton,6,Hamilton,municipality,Ontario,Adjacent city spillover,high
+P0022,Fergus,5,Fergus,community,Centre Wellington,Community in Centre Wellington,high
+P0056,WELLINGTON NORTH,5,Wellington North,township,County of Wellington,Uppercase variant,high
+P0027,Halton Hills,4,Halton Hills,municipality,Ontario,Adjacent municipality spillover,high
+P0036,MINTO,4,Minto,township,County of Wellington,Uppercase variant,high
+P0054,Stratford,4,Stratford,municipality,Ontario,Adjacent city spillover,high
+P0012,CENTRE WELLINGTON,3,Centre Wellington,township,County of Wellington,Uppercase variant,high
+P0018,ERIN,3,Erin,township,County of Wellington,Uppercase variant,high
+P0021,Erin,3,Erin,township,County of Wellington,Town in Wellington County,high
+P0039,Minto,3,Minto,township,County of Wellington,Town in Wellington County,high
+P0051,Saint Jacobs,3,St. Jacobs,community,Woolwich,Spelled-out variant of St. Jacobs,high
+P0053,St. Jacobs,3,St. Jacobs,community,Woolwich,Community in Woolwich Township,high
+P0001,Acton,2,Acton,community,Halton Hills,Community in Halton Hills spillover,high
+P0015,Centre Wellington,2,Centre Wellington,township,County of Wellington,Township in Wellington County,high
+P0020,Elora,2,Elora,community,Centre Wellington,Community in Centre Wellington,high
+P0024,GUELPH-ERAMOSA,2,Guelph-Eramosa,township,County of Wellington,Uppercase variant,high
+P0033,Kitchener/Wilmot,2,Kitchener/Wilmot,joint label,Region of Waterloo,Joint source label,high
+P0035,MAPLETON,2,Mapleton,township,County of Wellington,Uppercase variant,high
+P0037,Mapleton,2,Mapleton,township,County of Wellington,Township in Wellington County,high
+P0038,Maryhill,2,Maryhill,community,Woolwich,Community in Woolwich Township,high
+P0046,Paris,2,Paris,community,County of Brant,Community in Brant County spillover,high
+P0049,Puslinch,2,Puslinch,township,County of Wellington,Township in Wellington County,high
+P0055,Tavistock,2,Tavistock,community,Oxford County,Community in Oxford County spillover,high
+P0058,Waterloo/Kitchener,2,Kitchener/Waterloo,joint label,Region of Waterloo,Reversed joint label normalized,high
+P0059,Waterloo/Woolwich,2,Waterloo/Woolwich,joint label,Region of Waterloo,Joint source label,high
+P0062,Wellington North,2,Wellington North,township,County of Wellington,Township in Wellington County,high
+P0066,Woolwich/Cambridge,2,Woolwich/Cambridge,joint label,Region of Waterloo,Joint source label,high
+P0002,All,1,All,unresolved,,Source value meaning all geographies; not a place. Left unresolved.,high
+P0003,Arthur,1,Arthur,community,Wellington North,Community in Wellington North,high
+P0006,Bloomingdale,1,Bloomingdale,community,Woolwich,Community in Woolwich Township,high
+P0007,Brampton,1,Brampton,municipality,Ontario,Adjacent city spillover,high
+P0011,Brunner,1,Brunner,community,Perth County,Community spillover; containing municipality not verified,medium
+P0016,Clements,1,St. Clements,community,Wellesley,Shortened variant of St. Clements,medium
+P0017,Conestogo,1,Conestogo,community,Woolwich,Community in Woolwich Township,high
+P0026,Guelph-Eramosa,1,Guelph-Eramosa,township,County of Wellington,Township in Wellington County,high
+P0029,Haysville,1,Haysville,community,Wilmot,Community in Wilmot Township,medium
+P0034,Linwood,1,Linwood,community,Wellesley,Community in Wellesley Township,high
+P0040,New Dundee,1,New Dundee,community,Wilmot,Community in Wilmot Township,high
+P0045,PUSLINCH,1,Puslinch,township,County of Wellington,Uppercase variant,high
+P0052,St Clements,1,St. Clements,community,Wellesley,Community in Wellesley Township,high
+P0063,West Drayton,1,West Drayton,community,Mapleton,Community in Mapleton Township,medium
